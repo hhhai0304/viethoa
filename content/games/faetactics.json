@@ -1,0 +1,88 @@
+{
+  "slug": "faetactics",
+  "name": "Fae Tactics",
+  "platform": "PC",
+  "cover": "static/faetactics/cover.jpg",
+  "blurb": "Chiến thuật theo lượt giữa hai thế giới đã hoà vào nhau — nay đã có tiếng Việt trọn vẹn.",
+  "status": "Hoàn thành",
+  "version": "v1.0.0",
+  "updated": "2026-12-08",
+  "game_build": "6640916",
+  "appid": 995980,
+  "steam_url": "https://store.steampowered.com/app/995980/",
+  "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/faetactics-v1.0.0",
+  "summary": "Bản Việt hóa cho Fae Tactics trên PC (Steam). Toàn bộ hội thoại, mô tả kỹ năng, menu và giao diện đã dịch; tên nhân vật, địa danh, tên phép và chỉ số giữ nguyên tiếng Anh.",
+  "intro": [
+    "Fae Tactics là game chiến thuật theo lượt của EndlessFluff Games: Peony cùng nhóm bạn đi qua một thế giới mà thế giới tự nhiên và thế giới fae đã hoà vào nhau sau khi các Cổng Nguyên Tố vỡ. Game chưa có tiếng Việt chính thức — đây là bản dịch độc lập, làm 100% từ đầu.",
+    "Bản dịch không phân phối lại tệp nào của game: installer vá chính bản cài trên máy bạn, giữ nguyên kích thước hai tệp và sao lưu bản gốc trước khi sửa."
+  ],
+  "highlights": [
+    "Toàn bộ hội thoại, mô tả kỹ năng, menu, thiết lập và giao diện đã dịch — 8.204 dòng",
+    "Font tiếng Việt được nạp vào chính font giao diện của game, dấu đúng chiều và đúng cỡ",
+    "Tên nhân vật, địa danh, tên phép, chỉ số (HP/ATK/DEF/EXP/Mb) giữ nguyên tiếng Anh",
+    "Không tải lại tệp 1 GB nào: installer vá tại chỗ, kích thước hai tệp không đổi",
+    "Gỡ cài bằng một lệnh hoặc Steam → Verify integrity"
+  ],
+  "naming_policy": "Tên nhân vật, địa danh, tên phép và chỉ số giữ nguyên tiếng Anh — để bạn tra wiki, đọc hướng dẫn build hay nói chuyện với cộng đồng quốc tế mà không lệch thuật ngữ.",
+  "screens": [
+    {
+      "src": "../static/faetactics/menu.jpg",
+      "alt": "Menu chính Fae Tactics tiếng Việt với hai lựa chọn Chơi mới và Tải bản lưu",
+      "caption": "Menu chính"
+    },
+    {
+      "src": "../static/faetactics/font.jpg",
+      "alt": "Kiểm tra font tiếng Việt trong game với đầy đủ thanh điệu",
+      "caption": "Kiểm tra dấu tiếng Việt"
+    },
+    {
+      "src": "../static/faetactics/title.jpg",
+      "alt": "Màn hình tiêu đề Fae Tactics",
+      "caption": "Màn hình tiêu đề"
+    }
+  ],
+  "install": {
+    "windows": [
+      "Tải <code>FaeTactics.Viet.Hoa.v1.0.0.zip</code> (~1,7 MB) và giải nén ra một thư mục bất kỳ.",
+      "Cần <strong>Python 3.9+</strong> trên máy (<code>py -3 --version</code> để kiểm tra).",
+      "Tắt hẳn Fae Tactics và Steam nếu đang mở.",
+      "Mở terminal tại thư mục vừa giải nén và chạy <code>py -3 install.py</code> — script tự tìm thư mục cài game qua Steam, sao lưu hai tệp gốc rồi vá.",
+      "Nếu game nằm ở ổ khác, thêm đường dẫn: <code>py -3 install.py --game &quot;D:\\SteamLibrary\\steamapps\\common\\Fae Tactics&quot;</code>",
+      "Chạy game từ Steam. Kiểm tra nhanh: menu chính hiện <strong>Chơi mới</strong> / <strong>Tải bản lưu</strong>."
+    ]
+  },
+  "uninstall": [
+    "Chạy <code>py -3 install.py --restore</code> trong thư mục đã giải nén — hai tệp gốc được trả lại từ thư mục <code>backup/</code>.",
+    "Hoặc Steam → chuột phải <strong>Fae Tactics</strong> → <em>Thuộc tính</em> → <em>Tệp đã cài đặt</em> → <strong>Xác minh tính toàn vẹn của tệp trò chơi</strong>."
+  ],
+  "faq": [
+    {
+      "q": "Vì sao phải chạy installer thay vì chép đè tệp?",
+      "a": "Tệp dữ liệu của game là <code>data.win</code> nặng 1,03 GB. Phân phối nguyên tệp đó là quá nặng và không cần thiết, nên installer vá đúng những byte phải đổi trên bản cài của bạn: thay trang atlas font và cấp lại 138 ô glyph không dùng. Kích thước tệp không đổi."
+    },
+    {
+      "q": "Chọn tiếng Nhật/Hàn/Trung trong game thì sao?",
+      "a": "Ba block ngôn ngữ đó trong exe được dùng làm chỗ chứa text tiếng Việt, nên chọn chúng sẽ thấy tiếng Việt. Bản dịch được thiết kế cho khe <strong>English</strong>."
+    },
+    {
+      "q": "Game cập nhật thì bản Việt hóa còn dùng được không?",
+      "a": "Nếu bản cập nhật sửa <code>data.win</code> hoặc <code>fae_tactics.exe</code>, Steam sẽ ghi đè và bản dịch mất. Cứ chạy lại <code>install.py</code> sau mỗi lần cập nhật; nếu cấu trúc game đã đổi, installer báo lỗi thay vì làm hỏng game."
+    },
+    {
+      "q": "Cài bản Việt hóa có bị ban không?",
+      "a": "Bản dịch chỉ thay dữ liệu văn bản và font phía client, không đụng logic game, không can thiệp kết nối. Fae Tactics là game một người chơi, không có anti-cheat. Tuy vậy mọi thay đổi tệp đều là tự chịu rủi ro — bạn nên giữ thư mục <code>backup/</code>."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "v1.0.0",
+      "date": "2026-12-08",
+      "items": [
+        "Phát hành đầu tiên: 8.204 dòng đã dịch (5.579 hội thoại, 1.210 mô tả kỹ năng / lore / tip, 1.415 nhãn giao diện)",
+        "Font tiếng Việt nạp vào font giao diện thật của game; dấu đúng chiều, đúng cỡ, không lẫn font lạ",
+        "Tên riêng, địa danh, tên phép và chỉ số giữ nguyên tiếng Anh"
+      ]
+    }
+  ],
+  "page_updated": "2026-12-08"
+}
