@@ -578,6 +578,7 @@ def shell(site: dict, *, title: str, description: str, path: str, body: str,
 </div></header>
 {body}
 <script src="{rel}{asset_url('app.js')}" defer></script>
+<script src="{rel}{asset_url('lightbox.js')}" defer></script>
 </body>
 </html>
 """
