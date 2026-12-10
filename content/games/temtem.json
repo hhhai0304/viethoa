@@ -137,5 +137,11 @@
    "file": "Temtem_Linux.tar.gz",
    "hint": "bash install.sh — không cần sudo"
   }
- ]
+ ],
+ "wiki": {
+  "url": "https://temtem.haiho.net",
+  "label": "temtem.haiho.net",
+  "title": "tra cứu Temtem",
+  "blurb": "Wiki Temtem — tra loài, chỉ số, khu vực, vật phẩm"
+ }
 }

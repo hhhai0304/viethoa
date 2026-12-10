@@ -85,6 +85,23 @@ def render_downloads(game: dict) -> str:
     return '<div class="dl">' + "".join(cards) + "</div>" if cards else ""
 
 
+def render_wiki(game: dict) -> str:
+    """Wiki companion card, if this game ships one."""
+    wiki = game.get("wiki") or {}
+    if not wiki.get("url"):
+        return ""
+    card = (
+        f'<a class="card" href="{escape(wiki["url"])}" rel="noopener">'
+        f'<div class="os">Wiki</div>'
+        f'<div class="file">{escape(wiki.get("label", wiki["url"]))}</div>'
+        f'<div class="hint">{escape(wiki.get("blurb", ""))}</div></a>'
+    )
+    return ("\n<section id=\"wiki\">\n  <h2>Wiki hỗ trợ chơi game</h2>\n"
+            "  <p>Tra cứu dữ liệu game bằng tiếng Việt: " + escape(wiki.get("title", "")) +
+            " — tra tên, chỉ số, bản đồ, nhiệm vụ mà không phải mở wiki tiếng Anh.</p>\n"
+            '  <div class="dl">' + card + "</div>\n</section>\n")
+
+
 def render_screens(game: dict) -> str:
     shots = game.get("screens") or []
     if not shots:
@@ -290,6 +307,8 @@ def game_page(site: dict, game: dict) -> str:
   <div class="note warn"><p>Bản dịch áp lên hai file dữ liệu của game. Mỗi lần Steam cập nhật game,
   các file đó bị ghi đè và bản dịch sẽ mất — chạy lại installer là xong (nếu phiên bản đã được hỗ trợ).</p></div>
 </section>
+
+{render_wiki(game)}
 
 <section id="go-cai">
   <h2>Gỡ cài đặt</h2>
