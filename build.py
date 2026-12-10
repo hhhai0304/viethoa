@@ -235,6 +235,10 @@ def game_page(site: dict, game: dict) -> str:
     donate = donate_dialog(site, game["name"])
     donate_btn = ('<button type="button" class="cafe" data-open="moi-cafe">'
                   '☕ Mời mình một ly cà phê</button>') if donate else ""
+    steam_url = game.get("steam_url")
+    steam_link = f'\n    <a class="btn" href="{escape(steam_url)}" rel="noopener">Trang Steam</a>' if steam_url else ""
+    wiki_url = game.get("wiki_url")
+    wiki_link = f'\n    <a class="btn" href="{escape(wiki_url)}" rel="noopener noreferrer">Tra cứu game</a>' if wiki_url else ""
 
     body = f"""<header class="hero game-hero"><div class="wide game-heading"><div>
   <p class="kicker">{escape(site['tagline'])} · {escape(game['platform'])}</p>
@@ -244,8 +248,7 @@ def game_page(site: dict, game: dict) -> str:
      · khớp game build <strong>{escape(game.get('game_build', '—'))}</strong></p>
   <div class="btns">
     <a class="btn primary" href="{escape(game.get('release_url', '#'))}" rel="noopener">Tải và cài đặt</a>
-    <a class="btn" href="#cai-dat">Hướng dẫn cài</a>
-    <a class="btn" href="{escape(game.get('steam_url', '#'))}" rel="noopener">Trang Steam</a>
+    <a class="btn" href="#cai-dat">Hướng dẫn cài</a>{steam_link}{wiki_link}
   </div>
 </div><div class="art hero-art">{cover(game, '../')}</div></div></header>
 

@@ -9,6 +9,7 @@
  "updated": "2026-12-10",
  "game_build": "131072",
  "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.0",
+ "wiki_url": "https://fe.haiho.net/",
  "summary": "Bản Việt hóa cho Fire Emblem: Fortune's Weave chạy bằng bản recomp (fefw-recomp) trên PC và Steam Deck. Toàn bộ hội thoại, nhiệm vụ, mô tả kỹ năng/vật phẩm, menu đã được soát lại; tên nhân vật, địa danh, tên lớp, tên vật phẩm và kỹ năng giữ nguyên tiếng Anh.",
  "intro": [
   "Fire Emblem: Fortune's Weave là game chiến thuật theo lượt của Intelligent Systems, chạy trên Switch 2 và trên PC qua bản recomp mã nguồn mở fefw-recomp. Bản Việt hóa này thay phần chữ và font của game, không đụng vào dữ liệu gốc.",
