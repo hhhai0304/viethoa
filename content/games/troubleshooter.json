@@ -1,0 +1,114 @@
+{
+ "slug": "troubleshooter",
+ "name": "TROUBLESHOOTER: Abandoned Children",
+ "platform": "PC",
+ "cover": "static/troubleshooter/cover.jpg",
+ "blurb": "Chiến thuật theo lượt Hàn Quốc với hàng trăm giờ nội dung — nay đọc được bằng tiếng Việt.",
+ "status": "Hoàn thành",
+ "version": "v1.0.0",
+ "updated": "2026-12-10",
+ "game_build": "27224975",
+ "appid": 470310,
+ "steam_url": "https://store.steampowered.com/app/470310/",
+ "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/troubleshooter-v1.0.0",
+ "summary": "Bản Việt hóa cho TROUBLESHOOTER: Abandoned Children trên PC (Steam). Toàn bộ hội thoại, vụ án, thư từ, mô tả kỹ năng/vật phẩm, help và giao diện đã dịch; tên nhân vật, công ty, băng đảng, địa danh, tên skill/mastery/vật phẩm và chỉ số giữ nguyên tiếng Anh.",
+ "intro": [
+  "TROUBLESHOOTER: Abandoned Children là SRPG của Dandylion, lấy bối cảnh thành bang Valhalla — nơi các công ty tư nhân (troubleshooter) nhận \"yêu cầu\" điều tra, hộ tống, dọn dẹp băng đảng. Game chưa có tiếng Việt chính thức; đây là bản dịch độc lập, dịch từ bản tiếng Anh chính thức của game.",
+  "Game không giấu chữ trong file thực thi: mọi câu thoại nằm trong từ điển văn bản của engine (Ogre3D + CEGUI), nên bản Việt hóa chỉ ghi lại hai tệp từ điển — không sửa exe, không đóng gói lại asset, không thêm font."
+ ],
+ "highlights": [
+  "46.645 dòng đã dịch: hội thoại, vụ án, thư, mô tả kỹ năng/vật phẩm, help và toàn bộ giao diện",
+  "6.860 dòng giữ nguyên tiếng Anh theo đúng quy ước: tên nhân vật, công ty, băng đảng, địa danh, skill/mastery/vật phẩm, chỉ số (HP, SP, ATK, DEF, EXP, Mb)",
+  "Placeholder ($CompanyName$, $Value$…), mã màu của game ([colour='…']) và số dòng giữ nguyên từng ký tự — kiểm tra tự động trên cả 46.645 dòng, 0 lỗi",
+  "Không đụng file thực thi hay gói asset: chỉ hai tệp từ điển văn bản, installer tự sao lưu bản gốc",
+  "Dấu tiếng Việt hiển thị đúng ngay bằng font sẵn có của game — không cần cài font"
+ ],
+ "naming_policy": "Tên nhân vật, công ty, băng đảng, địa danh, tên skill/mastery/vật phẩm và chỉ số giữ nguyên tiếng Anh — để bạn tra wiki, đọc build hướng dẫn hay trao đổi với cộng đồng quốc tế mà không lệch thuật ngữ.",
+ "screens": [
+  {
+   "src": "../static/troubleshooter/title.jpg",
+   "alt": "Màn hình tiêu đề TROUBLESHOOTER với menu tiếng Việt: Ngoại tuyến, Trực tuyến, Tiếp Tục",
+   "caption": "Màn hình tiêu đề"
+  },
+  {
+   "src": "../static/troubleshooter/dialogue.jpg",
+   "alt": "Hội thoại trong game bằng tiếng Việt với đầy đủ dấu",
+   "caption": "Hội thoại"
+  },
+  {
+   "src": "../static/troubleshooter/choice.jpg",
+   "alt": "Lựa chọn hội thoại tiếng Việt trong game",
+   "caption": "Lựa chọn hội thoại"
+  },
+  {
+   "src": "../static/troubleshooter/log.jpg",
+   "alt": "Bảng Dialogue Log của game hiển thị các dòng thoại tiếng Việt",
+   "caption": "Nhật ký hội thoại"
+  },
+  {
+   "src": "../static/troubleshooter/credit.jpg",
+   "alt": "Dòng credit Việt hóa ở góc màn hình tiêu đề",
+   "caption": "Credit ở màn tiêu đề"
+  }
+ ],
+ "install": {
+  "windows": [
+   "Tải <code>Troubleshooter.Viet.Hoa.v1.0.0.zip</code> (dung lượng và SHA-256 ở thẻ tải phía trên) và giải nén ra một thư mục bất kỳ.",
+   "Cần <strong>Python 3.9+</strong> trên máy (<code>py -3 --version</code> để kiểm tra).",
+   "Tắt hẳn game và Steam nếu đang mở.",
+   "Mở terminal tại thư mục vừa giải nén và chạy <code>py -3 install.py</code> — script tự tìm thư mục game qua Steam, sao lưu hai tệp gốc rồi ghi bản dịch.",
+   "Nếu game nằm ở ổ khác: <code>py -3 install.py --game &quot;D:\\SteamLibrary\\steamapps\\common\\Troubleshooter&quot;</code>",
+   "Chạy game từ Steam và để ngôn ngữ <strong>English</strong>. Menu chính sẽ hiện <strong>Ngoại tuyến</strong> / <strong>Tiếp Tục</strong>."
+  ]
+ },
+ "uninstall": [
+  "Chạy <code>py -3 install.py --restore</code> trong thư mục đã giải nén — hai tệp gốc được trả lại từ <code>backup/</code>.",
+  "Hoặc Steam → chuột phải <strong>TROUBLESHOOTER: Abandoned Children</strong> → <em>Thuộc tính</em> → <em>Tệp đã cài đặt</em> → <strong>Xác minh tính toàn vẹn của tệp trò chơi</strong>."
+ ],
+ "faq": [
+  {
+   "q": "Vì sao phải chạy installer thay vì chép đè tệp?",
+   "a": "Installer kiểm tra bản cài của bạn có đúng bản dựng mà bản dịch được làm ra không (Steam build 27224975), sao lưu hai tệp gốc rồi chỉ thay phần chữ. Nếu game đã khác bản, installer dừng lại thay vì ghi đè mù."
+  },
+  {
+   "q": "Bản dịch ghi vào đâu trong game?",
+   "a": "Hai tệp từ điển văn bản của game: <code>Dictionary/eng/dic_keyword.dic</code> và <code>dic_text.dic</code>. Không tệp nào khác bị sửa — không exe, không gói asset, không font."
+  },
+  {
+   "q": "Chọn tiếng Hàn/Nhật/Trung trong game thì sao?",
+   "a": "Bản dịch nằm ở ô <strong>English</strong>, nên chọn các ngôn ngữ khác bạn sẽ thấy bản gốc của ngôn ngữ đó. Hãy để game ở English."
+  },
+  {
+   "q": "Game cập nhật thì bản Việt hóa còn dùng được không?",
+   "a": "Steam sẽ trả hai tệp về bản gốc và bản dịch mất. Cứ chạy lại <code>install.py</code> sau mỗi lần cập nhật; nếu bản cập nhật thay đổi cấu trúc từ điển, installer báo lỗi thay vì ghi hỏng."
+  },
+  {
+   "q": "Cài bản Việt hóa có bị ban không?",
+   "a": "Bản dịch chỉ thay dữ liệu văn bản phía client, không đụng logic game, không can thiệp kết nối. TROUBLESHOOTER có chế độ online, nên nếu bạn chơi online hãy cân nhắc; mọi thay đổi tệp đều là tự chịu rủi ro và bạn nên giữ thư mục <code>backup/</code>."
+  }
+ ],
+ "changelog": [
+  {
+   "version": "v1.0.0",
+   "date": "2026-12-10",
+   "items": [
+    "Phát hành đầu tiên: 46.645 dòng đã dịch (hội thoại, vụ án, thư, mô tả kỹ năng/vật phẩm, help, giao diện)",
+    "6.860 dòng tên riêng/thuật ngữ giữ nguyên tiếng Anh theo quy ước",
+    "Bản dịch chỉ gồm hai tệp từ điển; installer có kiểm tra bản dựng, sao lưu và gỡ cài",
+    "Credit Việt hóa hiển thị ở góc màn hình tiêu đề"
+   ]
+  }
+ ],
+ "page_updated": "2026-12-10",
+ "installation": {
+  "type": "installer",
+  "host": "PC (Windows)"
+ },
+ "assets": [
+  {
+   "os": "windows",
+   "file": "Troubleshooter.Viet.Hoa.v1.0.0.zip",
+   "hint": "py -3 install.py"
+  }
+ ]
+}

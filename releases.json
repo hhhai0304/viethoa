@@ -118,6 +118,30 @@
      "sha256": "e1c798fa797528d637549ed9111950ccf9f9b255c606948eb1c0ec836b7c1fc9"
     }
    ]
+  },
+  {
+   "gameId": "troubleshooter",
+   "name": "TROUBLESHOOTER: Abandoned Children",
+   "platform": "PC",
+   "installationType": "installer",
+   "releaseVersion": "v1.0.0",
+   "compatibleGameBuilds": [
+    "27224975"
+   ],
+   "publishedAt": "2026-12-10",
+   "status": "stable",
+   "pageUrl": "https://hhhai0304.github.io/viethoa/troubleshooter/",
+   "wikiUrl": null,
+   "releaseUrl": "https://github.com/hhhai0304/viethoa/releases/tag/troubleshooter-v1.0.0",
+   "artifacts": [
+    {
+     "os": "windows",
+     "file": "Troubleshooter.Viet.Hoa.v1.0.0.zip",
+     "url": "https://github.com/hhhai0304/viethoa/releases/download/troubleshooter-v1.0.0/Troubleshooter.Viet.Hoa.v1.0.0.zip",
+     "size": 1294711,
+     "sha256": "601af7411a908d347e575ec7d9c39049b67c002520df87645f4e3d824afc0e56"
+    }
+   ]
   }
  ]
 }
