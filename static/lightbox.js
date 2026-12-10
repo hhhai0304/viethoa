@@ -15,15 +15,10 @@
   dlg.innerHTML =
     '<div class="lb-bar">' +
       '<p class="lb-caption"></p>' +
-      '<div class="lb-tools">' +
-        '<button type="button" class="lb-btn" data-zoom="out" aria-label="Thu nhỏ">−</button>' +
-        '<button type="button" class="lb-btn" data-zoom="reset" aria-label="Về kích thước gốc">1:1</button>' +
-        '<button type="button" class="lb-btn" data-zoom="in" aria-label="Phóng to">+</button>' +
-        '<button type="button" class="lb-btn lb-close" aria-label="Đóng ảnh">×</button>' +
-      '</div>' +
+      '<button type="button" class="lb-close" aria-label="Đóng ảnh">×</button>' +
     '</div>' +
     '<figure class="lb-stage"><img alt=""></figure>' +
-    '<p class="lb-hint">Cuộn chuột hoặc chụm hai ngón để phóng to · kéo để di chuyển · Esc để đóng</p>';
+    '<p class="lb-hint">Cuộn chuột, chụm hai ngón hoặc phím +/− để phóng to · kéo để di chuyển · Esc để đóng</p>';
   document.body.appendChild(dlg);
 
   var img = dlg.querySelector(".lb-stage img");
@@ -97,13 +92,12 @@
     if ((e.target === dlg || e.target === stage) && !dragged) dlg.close();
   });
   dlg.querySelector(".lb-close").addEventListener("click", function () { dlg.close(); });
-  dlg.querySelectorAll("[data-zoom]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var c = center();
-      var mode = btn.dataset.zoom;
-      if (mode === "reset") reset();
-      else zoomAt(mode === "in" ? scale * 1.4 : scale / 1.4, c[0], c[1]);
-    });
+  // No zoom buttons: wheel, pinch, double-click and +/-/0 keep it keyboard usable.
+  dlg.addEventListener("keydown", function (e) {
+    var c = center();
+    if (e.key === "+" || e.key === "=") { e.preventDefault(); zoomAt(scale * 1.4, c[0], c[1]); }
+    else if (e.key === "-" || e.key === "_") { e.preventDefault(); zoomAt(scale / 1.4, c[0], c[1]); }
+    else if (e.key === "0") { e.preventDefault(); reset(); }
   });
 
   dlg.addEventListener("wheel", function (e) {

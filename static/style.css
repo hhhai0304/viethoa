@@ -23,7 +23,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 button, select { font: inherit; cursor: pointer; }
 [hidden] { display: none !important; }
 h1, h2, h3, p, figure { margin: 0; }
-h1, h2, h3 { text-wrap: balance; }
+h1, h2, h3 { text-wrap: balance; overflow-wrap: break-word; }
 .mast { border-bottom: 1px solid var(--line); background: var(--surface); }
 .mast-inner, .brand, .theme, .foot-inner, .card-end { display: flex; align-items: center; }
 .mast-inner, .foot-inner, .card-end { justify-content: space-between; gap: 1rem; }
@@ -118,7 +118,7 @@ dialog dd { margin: 0; overflow-wrap: anywhere; }
 .copy-status { font-size: .86rem; color: var(--ink); }
 @media (max-width: 680px) {
   .brand span { display: none; }
-  .game-link, .game-heading { grid-template-columns: 1fr; }
+  .game-link, .game-heading { grid-template-columns: minmax(0, 1fr); }
   .art { aspect-ratio: 2.4 / 1; min-height: 0; }
   .foot-inner { align-items: flex-start; flex-direction: column; gap: .6rem; }
   .tabbar button { font-size: .9rem; }
@@ -126,16 +126,14 @@ dialog dd { margin: 0; overflow-wrap: anywhere; }
 
 /* Screenshot lightbox (static/lightbox.js) */
 .shots img.lb-source { cursor: zoom-in; }
-dialog.lb { width: 100vw; max-width: 100vw; height: 100vh; max-height: 100vh; margin: 0; padding: 0; border: 0; background: color-mix(in srgb, #06110f 94%, transparent); color: #f3f6f2; display: grid; grid-template-rows: auto 1fr auto; }
+dialog.lb { position: fixed; inset: 0; width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 0; border: 0; background: color-mix(in srgb, #06110f 94%, transparent); color: #f3f6f2; display: grid; grid-template-rows: auto 1fr auto; }
 dialog.lb:not([open]) { display: none; }
 dialog.lb::backdrop { background: #06110fcc; }
-dialog.lb .lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px max(12px, env(safe-area-inset-left)) 10px max(12px, env(safe-area-inset-right)); }
+dialog.lb .lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px calc(16px + env(safe-area-inset-right)) 10px calc(16px + env(safe-area-inset-left)); box-sizing: border-box; }
 dialog.lb .lb-caption { margin: 0; font-size: .9rem; color: #cfe0d8; }
-dialog.lb .lb-tools { display: flex; gap: 8px; }
-dialog.lb .lb-btn { min-width: 44px; min-height: 44px; padding: 0 10px; border: 1px solid #ffffff33; border-radius: 10px; background: #ffffff12; color: inherit; font-size: 1.15rem; line-height: 1; }
-dialog.lb .lb-btn:hover { background: #ffffff24; border-color: #ffffff66; }
-dialog.lb .lb-btn:focus-visible { outline: 3px solid #84e3c7; outline-offset: 2px; }
-dialog.lb .lb-close { font-size: 1.45rem; }
+dialog.lb .lb-close { flex: none; width: 44px; height: 44px; padding: 0; border: 1px solid #ffffff33; border-radius: 10px; background: #ffffff12; color: inherit; font-size: 1.5rem; line-height: 1; }
+dialog.lb .lb-close:hover { background: #ffffff24; border-color: #ffffff66; }
+dialog.lb .lb-close:focus-visible { outline: 3px solid #84e3c7; outline-offset: 2px; }
 dialog.lb .lb-stage { margin: 0; display: grid; place-items: center; overflow: hidden; touch-action: none; overscroll-behavior: contain; }
 dialog.lb .lb-stage img { max-width: 100%; max-height: 100%; transform-origin: center center; will-change: transform; user-select: none; -webkit-user-drag: none; }
 dialog.lb .lb-stage.dragging img { cursor: grabbing !important; }
