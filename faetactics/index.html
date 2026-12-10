@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fae Tactics Việt Hóa — Patch tiếng Việt cho PC &amp; Steam Deck</title>
+<title>Fae Tactics Việt Hóa — Trình cài tiếng Việt cho PC (Windows)</title>
 <meta name="description" content="Bản Việt hóa cho Fae Tactics trên PC (Steam). Toàn bộ hội thoại, mô tả kỹ năng, menu và giao diện đã dịch; tên nhân vật, địa danh, tên phép và chỉ số giữ nguyên tiếng Anh.">
 <link rel="canonical" href="https://hhhai0304.github.io/viethoa/faetactics/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Việt Hóa">
 <meta property="og:locale" content="vi_VN">
-<meta property="og:title" content="Fae Tactics Việt Hóa — Patch tiếng Việt cho PC &amp; Steam Deck">
+<meta property="og:title" content="Fae Tactics Việt Hóa — Trình cài tiếng Việt cho PC (Windows)">
 <meta property="og:description" content="Bản Việt hóa cho Fae Tactics trên PC (Steam). Toàn bộ hội thoại, mô tả kỹ năng, menu và giao diện đã dịch; tên nhân vật, địa danh, tên phép và chỉ số giữ nguyên tiếng Anh.">
 <meta property="og:url" content="https://hhhai0304.github.io/viethoa/faetactics/">
 <meta property="og:image" content="https://hhhai0304.github.io/viethoa/static/og-default.png">
@@ -25,8 +25,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet">
 <style>.keyart { max-width: 100%; }</style>
-<link rel="stylesheet" href="../static/style.css?v=eda19a79c645">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fae Tactics Việt Hóa", "operatingSystem": "Windows, Linux", "applicationCategory": "GameApplication", "softwareVersion": "v1.0.0", "inLanguage": "vi", "url": "https://hhhai0304.github.io/viethoa/faetactics/", "description": "Bản Việt hóa cho Fae Tactics trên PC (Steam). Toàn bộ hội thoại, mô tả kỹ năng, menu và giao diện đã dịch; tên nhân vật, địa danh, tên phép và chỉ số giữ nguyên tiếng Anh.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Vì sao phải chạy installer thay vì chép đè tệp?", "acceptedAnswer": {"@type": "Answer", "text": "Tệp dữ liệu của game là <code>data.win</code> nặng 1,03 GB. Phân phối nguyên tệp đó là quá nặng và không cần thiết, nên installer vá đúng những byte phải đổi trên bản cài của bạn: thay trang atlas font và cấp lại 138 ô glyph không dùng. Kích thước tệp không đổi."}}, {"@type": "Question", "name": "Chọn tiếng Nhật/Hàn/Trung trong game thì sao?", "acceptedAnswer": {"@type": "Answer", "text": "Ba block ngôn ngữ đó trong exe được dùng làm chỗ chứa text tiếng Việt, nên chọn chúng sẽ thấy tiếng Việt. Bản dịch được thiết kế cho khe <strong>English</strong>."}}, {"@type": "Question", "name": "Game cập nhật thì bản Việt hóa còn dùng được không?", "acceptedAnswer": {"@type": "Answer", "text": "Nếu bản cập nhật sửa <code>data.win</code> hoặc <code>fae_tactics.exe</code>, Steam sẽ ghi đè và bản dịch mất. Cứ chạy lại <code>install.py</code> sau mỗi lần cập nhật; nếu cấu trúc game đã đổi, installer báo lỗi thay vì làm hỏng game."}}, {"@type": "Question", "name": "Cài bản Việt hóa có bị ban không?", "acceptedAnswer": {"@type": "Answer", "text": "Bản dịch chỉ thay dữ liệu văn bản và font phía client, không đụng logic game, không can thiệp kết nối. Fae Tactics là game một người chơi, không có anti-cheat. Tuy vậy mọi thay đổi tệp đều là tự chịu rủi ro — bạn nên giữ thư mục <code>backup/</code>."}}]}]</script>
+<link rel="stylesheet" href="../static/style.css?v=7a71f4635fb0">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Fae Tactics Việt Hóa", "operatingSystem": "Windows", "applicationCategory": "GameApplication", "softwareVersion": "v1.0.0", "inLanguage": "vi", "url": "https://hhhai0304.github.io/viethoa/faetactics/", "description": "Bản Việt hóa cho Fae Tactics trên PC (Steam). Toàn bộ hội thoại, mô tả kỹ năng, menu và giao diện đã dịch; tên nhân vật, địa danh, tên phép và chỉ số giữ nguyên tiếng Anh.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "VND"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Vì sao phải chạy installer thay vì chép đè tệp?", "acceptedAnswer": {"@type": "Answer", "text": "Tệp dữ liệu của game là data.win nặng 1,03 GB. Phân phối nguyên tệp đó là quá nặng và không cần thiết, nên installer vá đúng những byte phải đổi trên bản cài của bạn: thay trang atlas font và cấp lại 138 ô glyph không dùng. Kích thước tệp không đổi."}}, {"@type": "Question", "name": "Chọn tiếng Nhật/Hàn/Trung trong game thì sao?", "acceptedAnswer": {"@type": "Answer", "text": "Ba block ngôn ngữ đó trong exe được dùng làm chỗ chứa text tiếng Việt, nên chọn chúng sẽ thấy tiếng Việt. Bản dịch được thiết kế cho khe English."}}, {"@type": "Question", "name": "Game cập nhật thì bản Việt hóa còn dùng được không?", "acceptedAnswer": {"@type": "Answer", "text": "Nếu bản cập nhật sửa data.win hoặc fae_tactics.exe, Steam sẽ ghi đè và bản dịch mất. Cứ chạy lại install.py sau mỗi lần cập nhật; nếu cấu trúc game đã đổi, installer báo lỗi thay vì làm hỏng game."}}, {"@type": "Question", "name": "Cài bản Việt hóa có bị ban không?", "acceptedAnswer": {"@type": "Answer", "text": "Bản dịch chỉ thay dữ liệu văn bản và font phía client, không đụng logic game, không can thiệp kết nối. Fae Tactics là game một người chơi, không có anti-cheat. Tuy vậy mọi thay đổi tệp đều là tự chịu rủi ro — bạn nên giữ thư mục backup/."}}]}]</script>
 </head>
 <body id="top">
 <header class="mast"><div class="wide mast-inner">
@@ -38,7 +38,7 @@
 <header class="hero game-hero"><div class="wide game-heading"><div>
   <p class="kicker">Bản Việt hóa của người hâm mộ · PC</p>
   <h1>Fae Tactics Việt Hóa</h1>
-  <p class="sub">Bản dịch tiếng Việt cho Fae Tactics trên PC — Windows và Steam Deck.</p>
+  <p class="sub">Bản dịch tiếng Việt cho Fae Tactics trên PC (Windows).</p>
   <p class="meta">Phiên bản <strong>v1.0.0</strong> · cập nhật 2026-12-08
      · khớp game build <strong>6640916</strong></p>
   <div class="btns">
@@ -73,18 +73,16 @@
 
 <section id="tai-ve">
   <h2>Tải về</h2>
-  <p>Gói cài chỉ chứa phần chữ tiếng Việt và script cài — không kèm file game. Bạn cần sở hữu
-  Fae Tactics trên Steam để cài được.</p>
-  <div class="dl"><a class="card" href="https://github.com/hhhai0304/viethoa/releases/download/faetactics-v1.0.0/FaeTactics.Viet.Hoa.v1.0.0.zip" rel="noopener"><div class="os">Windows</div><div class="file">FaeTactics.Viet.Hoa.v1.0.0.zip</div><div class="hint">py -3 install.py</div></a></div>
+  <p>Gói cài chỉ chứa phần chữ tiếng Việt và script cài — không kèm file game. Bạn cần sở hữu Fae Tactics trên Steam để cài được.</p>
+  <div class="dl"><a class="card" href="https://github.com/hhhai0304/viethoa/releases/download/faetactics-v1.0.0/FaeTactics.Viet.Hoa.v1.0.0.zip" rel="noopener"><div class="os">Windows</div><div class="file">FaeTactics.Viet.Hoa.v1.0.0.zip</div><div class="hint">py -3 install.py</div><div class="digest"><span class="size">1,7 MB</span><code class="sha" title="SHA-256 của tệp phát hành">118649bf4ce102755d712e156a432a83d487e0a16132ed954c314f84b29defcf</code></div></a></div>
+  <p class="hint">SHA-256 ở mỗi tệp cho biết tệp bạn tải về trùng khớp đúng bản đã phát hành — nó xác minh tính toàn vẹn, không tự nó bảo đảm tệp an toàn. Kiểm tra bằng <code>certutil -hashfile &lt;tệp&gt; SHA256</code> (Windows) hoặc <code>sha256sum &lt;tệp&gt;</code> (Linux).</p>
 </section>
 
 <section id="cai-dat">
   <h2>Hướng dẫn cài</h2>
-  <p>Installer tự tìm thư mục cài game, kiểm tra đúng phiên bản, sao lưu file gốc rồi mới áp bản dịch.
-  Nếu game của bạn khác phiên bản, nó sẽ dừng lại và báo rõ thay vì làm hỏng game.</p>
-  <div class="tabs"><div class="tabbar" role="tablist"><button role="tab" type="button" aria-selected="true" aria-controls="tab-windows">Windows</button></div><div class="tabpane" id="tab-windows" role="tabpanel"><ol><li>Tải <code>FaeTactics.Viet.Hoa.v1.0.0.zip</code> (~1,7 MB) và giải nén ra một thư mục bất kỳ.</li><li>Cần <strong>Python 3.9+</strong> trên máy (<code>py -3 --version</code> để kiểm tra).</li><li>Tắt hẳn Fae Tactics và Steam nếu đang mở.</li><li>Mở terminal tại thư mục vừa giải nén và chạy <code>py -3 install.py</code> — script tự tìm thư mục cài game qua Steam, sao lưu hai tệp gốc rồi vá.</li><li>Nếu game nằm ở ổ khác, thêm đường dẫn: <code>py -3 install.py --game &quot;D:\SteamLibrary\steamapps\common\Fae Tactics&quot;</code></li><li>Chạy game từ Steam. Kiểm tra nhanh: menu chính hiện <strong>Chơi mới</strong> / <strong>Tải bản lưu</strong>.</li></ol></div></div>
-  <div class="note warn"><p>Bản dịch áp lên hai file dữ liệu của game. Mỗi lần Steam cập nhật game,
-  các file đó bị ghi đè và bản dịch sẽ mất — chạy lại installer là xong (nếu phiên bản đã được hỗ trợ).</p></div>
+  <p>Installer tự tìm thư mục cài game, kiểm tra đúng phiên bản, sao lưu file gốc rồi mới áp bản dịch. Nếu game của bạn khác phiên bản, nó sẽ dừng lại và báo rõ thay vì làm hỏng game.</p>
+  <div class="tabs"><div class="tabbar" role="tablist"><button role="tab" type="button" aria-selected="true" aria-controls="tab-windows">Windows</button></div><div class="tabpane" id="tab-windows" role="tabpanel"><ol><li>Tải <code>FaeTactics.Viet.Hoa.v1.0.0.zip</code> (dung lượng và SHA-256 ở thẻ tải phía trên) và giải nén ra một thư mục bất kỳ.</li><li>Cần <strong>Python 3.9+</strong> trên máy (<code>py -3 --version</code> để kiểm tra).</li><li>Tắt hẳn Fae Tactics và Steam nếu đang mở.</li><li>Mở terminal tại thư mục vừa giải nén và chạy <code>py -3 install.py</code> — script tự tìm thư mục cài game qua Steam, sao lưu hai tệp gốc rồi vá.</li><li>Nếu game nằm ở ổ khác, thêm đường dẫn: <code>py -3 install.py --game &quot;D:\SteamLibrary\steamapps\common\Fae Tactics&quot;</code></li><li>Chạy game từ Steam. Kiểm tra nhanh: menu chính hiện <strong>Chơi mới</strong> / <strong>Tải bản lưu</strong>.</li></ol></div></div>
+  <div class="note warn"><p>Bản dịch áp lên các file dữ liệu của game. Mỗi lần Steam cập nhật game, các file đó bị ghi đè và bản dịch sẽ mất — chạy lại installer là xong (nếu phiên bản đã được hỗ trợ).</p></div>
 </section>
 
 <section id="go-cai">
@@ -94,7 +92,7 @@
 
 <section id="hoi-dap">
   <h2>Hỏi đáp</h2>
-  <details><summary>Vì sao phải chạy installer thay vì chép đè tệp?</summary><p>Tệp dữ liệu của game là &lt;code&gt;data.win&lt;/code&gt; nặng 1,03 GB. Phân phối nguyên tệp đó là quá nặng và không cần thiết, nên installer vá đúng những byte phải đổi trên bản cài của bạn: thay trang atlas font và cấp lại 138 ô glyph không dùng. Kích thước tệp không đổi.</p></details><details><summary>Chọn tiếng Nhật/Hàn/Trung trong game thì sao?</summary><p>Ba block ngôn ngữ đó trong exe được dùng làm chỗ chứa text tiếng Việt, nên chọn chúng sẽ thấy tiếng Việt. Bản dịch được thiết kế cho khe &lt;strong&gt;English&lt;/strong&gt;.</p></details><details><summary>Game cập nhật thì bản Việt hóa còn dùng được không?</summary><p>Nếu bản cập nhật sửa &lt;code&gt;data.win&lt;/code&gt; hoặc &lt;code&gt;fae_tactics.exe&lt;/code&gt;, Steam sẽ ghi đè và bản dịch mất. Cứ chạy lại &lt;code&gt;install.py&lt;/code&gt; sau mỗi lần cập nhật; nếu cấu trúc game đã đổi, installer báo lỗi thay vì làm hỏng game.</p></details><details><summary>Cài bản Việt hóa có bị ban không?</summary><p>Bản dịch chỉ thay dữ liệu văn bản và font phía client, không đụng logic game, không can thiệp kết nối. Fae Tactics là game một người chơi, không có anti-cheat. Tuy vậy mọi thay đổi tệp đều là tự chịu rủi ro — bạn nên giữ thư mục &lt;code&gt;backup/&lt;/code&gt;.</p></details>
+  <details><summary>Vì sao phải chạy installer thay vì chép đè tệp?</summary><p>Tệp dữ liệu của game là <code>data.win</code> nặng 1,03 GB. Phân phối nguyên tệp đó là quá nặng và không cần thiết, nên installer vá đúng những byte phải đổi trên bản cài của bạn: thay trang atlas font và cấp lại 138 ô glyph không dùng. Kích thước tệp không đổi.</p></details><details><summary>Chọn tiếng Nhật/Hàn/Trung trong game thì sao?</summary><p>Ba block ngôn ngữ đó trong exe được dùng làm chỗ chứa text tiếng Việt, nên chọn chúng sẽ thấy tiếng Việt. Bản dịch được thiết kế cho khe <strong>English</strong>.</p></details><details><summary>Game cập nhật thì bản Việt hóa còn dùng được không?</summary><p>Nếu bản cập nhật sửa <code>data.win</code> hoặc <code>fae_tactics.exe</code>, Steam sẽ ghi đè và bản dịch mất. Cứ chạy lại <code>install.py</code> sau mỗi lần cập nhật; nếu cấu trúc game đã đổi, installer báo lỗi thay vì làm hỏng game.</p></details><details><summary>Cài bản Việt hóa có bị ban không?</summary><p>Bản dịch chỉ thay dữ liệu văn bản và font phía client, không đụng logic game, không can thiệp kết nối. Fae Tactics là game một người chơi, không có anti-cheat. Tuy vậy mọi thay đổi tệp đều là tự chịu rủi ro — bạn nên giữ thư mục <code>backup/</code>.</p></details>
 </section>
 
 <section id="thay-doi">
@@ -104,12 +102,13 @@
 
 <hr class="sep">
 <p class="lang">Bản Việt hóa do người hâm mộ thực hiện, không liên kết với nhà phát hành hay Steam.
-Vui lòng mua game để ủng hộ nhà phát triển.</p>
+Vui lòng mua game để ủng hộ nhà phát triển. Gặp lỗi dịch hoặc lỗi cài?
+<a href="https://github.com/hhhai0304/viethoa/issues/new?template=bao-loi.yml&amp;title=%5BFae+Tactics%5D+" rel="noopener">Báo lỗi trên GitHub</a>.</p>
 </main>
 
 <footer><div class="wrap">
   <p><strong>Fae Tactics Việt Hóa</strong> · v1.0.0 · Việt hóa bởi Hải</p>
-  <p><a href="../">Tất cả bản Việt hóa</a> · <a href="https://store.steampowered.com/app/995980/" rel="noopener">Steam</a></p>
+  <p><a href="../">Tất cả bản Việt hóa</a> · <a href="https://store.steampowered.com/app/995980/" rel="noopener">Steam</a> · <a href="https://github.com/hhhai0304/viethoa/issues/new?template=bao-loi.yml&amp;title=%5BFae+Tactics%5D+" rel="noopener">Báo lỗi</a></p>
   <p style="margin-top:14px"><button type="button" class="cafe" data-open="moi-cafe">☕ Mời mình một ly cà phê</button></p>
 </div></footer>
 
@@ -130,6 +129,6 @@ Vui lòng mua game để ủng hộ nhà phát triển.</p>
   </div>
 </dialog>
 
-<script src="../static/app.js?v=de5a2815a2db" defer></script>
+<script src="../static/app.js?v=79f4a00958f6" defer></script>
 </body>
 </html>

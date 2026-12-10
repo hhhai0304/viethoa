@@ -49,7 +49,7 @@
  ],
  "install": {
   "windows": [
-   "Tải <code>FEFW.Viet.Hoa.v1.0.0.zip</code> (~7,6 MB) và giải nén.",
+   "Tải <code>FEFW.Viet.Hoa.v1.0.0.zip</code> (dung lượng và SHA-256 ở thẻ tải phía trên) và giải nén.",
    "Mở thư mục cài game (nơi có <code>fefw.exe</code>), vào tiếp thư mục <code>mods</code>.",
    "Chép nguyên thư mục <code>viet-hoa</code> vào <code>mods\\</code>.",
    "Chạy game. Trong <code>fefw.log</code> sẽ có dòng <code>mods: viet-hoa: RomFS from …</code> và <code>1 RomFS mod(s), 533 files</code> — đó là dấu hiệu mod đã nạp."
@@ -97,6 +97,11 @@
   }
  ],
  "page_updated": "2026-12-10",
+ "installation": {
+  "type": "mod",
+  "host": "bản recomp PC (Windows và Steam Deck)",
+  "ownership": "Gói này là mod RomFS cho bản recomp fefw-recomp — bạn cần bản game của riêng mình."
+ },
  "wiki": {
   "url": "https://fe.haiho.net",
   "label": "fe.haiho.net",

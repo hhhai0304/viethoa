@@ -89,6 +89,9 @@ li + li { margin-top: .3rem; }
 .card:hover, details[open] { border-color: var(--accent); }
 .file { font-weight: 600; }
 .hint, figcaption, .lang, .when { font-size: .85rem; }
+.digest { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+.digest .size { font: .8rem monospace; color: var(--muted); }
+.digest .sha { font: .68rem/1.5 monospace; color: var(--muted); background: none; padding: 0; overflow-wrap: anywhere; }
 code { background: var(--soft); border-radius: 4px; padding: .1em .3em; }
 .tabs, .shots figure { overflow: hidden; }
 .tabbar { background: var(--bg); border-bottom: 1px solid var(--line); }

@@ -43,7 +43,7 @@
  ],
  "install": {
   "windows": [
-   "Tải <code>FaeTactics.Viet.Hoa.v1.0.0.zip</code> (~1,7 MB) và giải nén ra một thư mục bất kỳ.",
+   "Tải <code>FaeTactics.Viet.Hoa.v1.0.0.zip</code> (dung lượng và SHA-256 ở thẻ tải phía trên) và giải nén ra một thư mục bất kỳ.",
    "Cần <strong>Python 3.9+</strong> trên máy (<code>py -3 --version</code> để kiểm tra).",
    "Tắt hẳn Fae Tactics và Steam nếu đang mở.",
    "Mở terminal tại thư mục vừa giải nén và chạy <code>py -3 install.py</code> — script tự tìm thư mục cài game qua Steam, sao lưu hai tệp gốc rồi vá.",
@@ -85,6 +85,10 @@
   }
  ],
  "page_updated": "2026-12-08",
+ "installation": {
+  "type": "installer",
+  "host": "PC (Windows)"
+ },
  "assets": [
   {
    "os": "windows",

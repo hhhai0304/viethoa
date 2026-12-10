@@ -45,7 +45,7 @@
  ],
  "install": {
   "windows": [
-   "Tải <code>Temtem_Windows.zip</code> (~1.7 MB) và giải nén ra một thư mục bất kỳ.",
+   "Tải <code>Temtem_Windows.zip</code> (dung lượng và SHA-256 ở thẻ tải phía trên) và giải nén ra một thư mục bất kỳ.",
    "Tắt hẳn Temtem và Steam nếu đang mở.",
    "Nhấp đôi <code>install.bat</code> — script tự tìm thư mục cài game qua Steam, kiểm tra đúng phiên bản, sao lưu file gốc rồi vá.",
    "Nếu Windows hỏi <em>Windows protected your PC</em>, bấm <em>More info</em> → <em>Run anyway</em> (script không ký số).",
@@ -53,7 +53,7 @@
   ],
   "deck": [
    "Chuyển sang Desktop Mode (Power → Switch to Desktop).",
-   "Tải <code>Temtem_Linux.tar.gz</code> (~1.7 MB), giải nén ra <code>~/Downloads</code>.",
+   "Tải <code>Temtem_Linux.tar.gz</code>, giải nén ra <code>~/Downloads</code>.",
    "Mở Konsole trong thư mục vừa giải nén và chạy <code>bash install.sh</code>.",
    "Script tự dò thư viện Steam, kiểm tra phiên bản, sao lưu rồi vá — không cần sudo.",
    "Về Game Mode, mở Temtem, vào <em>Cài đặt → Ngôn ngữ</em> và chọn <strong>Tiếng Anh</strong>."
@@ -125,7 +125,11 @@
    ]
   }
  ],
- "page_updated": "2026-11-19",
+ "page_updated": "2026-11-24",
+ "installation": {
+  "type": "installer",
+  "host": "PC (Windows và Steam Deck)"
+ },
  "assets": [
   {
    "os": "windows",

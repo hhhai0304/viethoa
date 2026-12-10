@@ -1,0 +1,92 @@
+name: Báo lỗi bản dịch
+description: Lỗi chính tả, câu khó hiểu, lỗi hiển thị font, hoặc lỗi cài đặt.
+title: "[Game] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã báo lỗi. Vài lưu ý trước khi gửi:
+
+        - Ghi rõ **game**, **phiên bản Việt hóa** và **phiên bản game** — mình chỉ sửa được khi biết bạn đang chạy bản nào.
+        - **Đừng** đính kèm file save, tài khoản Steam hay thông tin cá nhân. Ảnh chụp màn hình là đủ.
+        - Với Fire Emblem: Fortune's Weave, nếu ảnh có nội dung tiết lộ cốt truyện, hãy ghi rõ ở ô cuối để mình gắn nhãn spoiler.
+
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - Temtem
+        - NEO: The World Ends with You
+        - Fae Tactics
+        - Fire Emblem: Fortune's Weave
+        - Khác / không có trong danh sách
+    validations:
+      required: true
+
+  - type: input
+    id: viethoa-version
+    attributes:
+      label: Phiên bản Việt hóa
+      description: Ghi ở đầu trang của game (ví dụ v1.0.2).
+      placeholder: v1.0.2
+    validations:
+      required: true
+
+  - type: input
+    id: game-build
+    attributes:
+      label: Phiên bản game
+      description: Dòng "khớp game build" trên trang, hoặc build id trong Steam → Thuộc tính.
+      placeholder: "1.8.3 (buildid 22676680)"
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Loại lỗi
+      options:
+        - Sai chính tả / ngữ pháp
+        - Câu tối nghĩa, dịch sai nghĩa
+        - Lỗi font, dấu tiếng Việt
+        - Chữ tràn khung, cắt chữ, xuống dòng sai
+        - Tên riêng bị dịch (đáng lẽ giữ tiếng Anh)
+        - Cài đặt thất bại / installer báo lỗi
+        - Khác
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Nội dung hiện tại
+      description: Chép đúng câu đang hiện trong game, càng nguyên văn càng tốt.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Nội dung mong muốn
+      description: Câu bạn nghĩ nên hiển thị. Không cần hoàn chỉnh.
+
+  - type: input
+    id: where
+    attributes:
+      label: Vị trí trong game
+      description: Màn hình, nhiệm vụ, tên nhân vật, hoặc string ID nếu bạn biết.
+      placeholder: "Menu chính → Cài đặt"
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Ảnh chụp màn hình
+      description: Kéo thả ảnh vào đây (tùy chọn). Không đính kèm save game.
+
+  - type: checkboxes
+    id: spoiler
+    attributes:
+      label: Nội dung tiết lộ cốt truyện
+      options:
+        - label: Ảnh/nội dung trên có tiết lộ cốt truyện (mình sẽ gắn nhãn spoiler)
+          required: false

@@ -1,0 +1,123 @@
+{
+ "schemaVersion": 1,
+ "site": {
+  "name": "Việt Hóa",
+  "url": "https://hhhai0304.github.io/viethoa/",
+  "repo": "https://github.com/hhhai0304/viethoa"
+ },
+ "generatedFrom": {
+  "latestPageUpdate": "2026-12-10"
+ },
+ "games": [
+  {
+   "gameId": "faetactics",
+   "name": "Fae Tactics",
+   "platform": "PC",
+   "installationType": "installer",
+   "releaseVersion": "v1.0.0",
+   "compatibleGameBuilds": [
+    "6640916"
+   ],
+   "publishedAt": "2026-12-08",
+   "status": "stable",
+   "pageUrl": "https://hhhai0304.github.io/viethoa/faetactics/",
+   "wikiUrl": null,
+   "releaseUrl": "https://github.com/hhhai0304/viethoa/releases/tag/faetactics-v1.0.0",
+   "artifacts": [
+    {
+     "os": "windows",
+     "file": "FaeTactics.Viet.Hoa.v1.0.0.zip",
+     "url": "https://github.com/hhhai0304/viethoa/releases/download/faetactics-v1.0.0/FaeTactics.Viet.Hoa.v1.0.0.zip",
+     "size": 1721802,
+     "sha256": "118649bf4ce102755d712e156a432a83d487e0a16132ed954c314f84b29defcf"
+    }
+   ]
+  },
+  {
+   "gameId": "fefw",
+   "name": "Fire Emblem: Fortune's Weave",
+   "platform": "Switch 2",
+   "installationType": "mod",
+   "releaseVersion": "v1.0.0",
+   "compatibleGameBuilds": [
+    "131072"
+   ],
+   "publishedAt": "2026-12-10",
+   "status": "stable",
+   "pageUrl": "https://hhhai0304.github.io/viethoa/fefw/",
+   "wikiUrl": "https://fe.haiho.net/",
+   "releaseUrl": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.0",
+   "artifacts": [
+    {
+     "os": "windows",
+     "file": "FEFW.Viet.Hoa.v1.0.0.zip",
+     "url": "https://github.com/hhhai0304/viethoa/releases/download/fefw-v1.0.0/FEFW.Viet.Hoa.v1.0.0.zip",
+     "size": 7643504,
+     "sha256": "88984bd1b89edc79f9f823caac79944f3ded110a7c6cf8d1c164078b86549508"
+    },
+    {
+     "os": "deck",
+     "file": "FEFW.Viet.Hoa.v1.0.0.zip",
+     "url": "https://github.com/hhhai0304/viethoa/releases/download/fefw-v1.0.0/FEFW.Viet.Hoa.v1.0.0.zip",
+     "size": 7643504,
+     "sha256": "88984bd1b89edc79f9f823caac79944f3ded110a7c6cf8d1c164078b86549508"
+    }
+   ]
+  },
+  {
+   "gameId": "neo-twewy",
+   "name": "NEO: The World Ends with You",
+   "platform": "PC",
+   "installationType": "file_replacement",
+   "releaseVersion": "v1.0.1",
+   "compatibleGameBuilds": [
+    "20270456"
+   ],
+   "publishedAt": "2026-12-03",
+   "status": "stable",
+   "pageUrl": "https://hhhai0304.github.io/viethoa/neo-twewy/",
+   "wikiUrl": null,
+   "releaseUrl": "https://github.com/hhhai0304/viethoa/releases/tag/neo-v1.0.1",
+   "artifacts": [
+    {
+     "os": "windows",
+     "file": "NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.1.zip",
+     "url": "https://github.com/hhhai0304/viethoa/releases/download/neo-v1.0.1/NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.1.zip",
+     "size": 64150691,
+     "sha256": "1cc05a257ecd42568a21560fc8d0e9dc1b2063f2967fb46d6f65f76a740e5003"
+    }
+   ]
+  },
+  {
+   "gameId": "temtem",
+   "name": "Temtem",
+   "platform": "PC",
+   "installationType": "installer",
+   "releaseVersion": "v1.0.2",
+   "compatibleGameBuilds": [
+    "1.8.3 (buildid 22676680)"
+   ],
+   "publishedAt": "2026-11-24",
+   "status": "stable",
+   "pageUrl": "https://hhhai0304.github.io/viethoa/temtem/",
+   "wikiUrl": "https://temtem.haiho.net/",
+   "releaseUrl": "https://github.com/hhhai0304/viethoa/releases/tag/v1.0.2",
+   "artifacts": [
+    {
+     "os": "windows",
+     "file": "Temtem_Windows.zip",
+     "url": "https://github.com/hhhai0304/viethoa/releases/download/v1.0.2/Temtem_Windows.zip",
+     "size": 1740699,
+     "sha256": "601f557f897e96c3de3cb5897dc5f804fff552612b601f940a5cf86dc37cb71d"
+    },
+    {
+     "os": "deck",
+     "file": "Temtem_Linux.tar.gz",
+     "url": "https://github.com/hhhai0304/viethoa/releases/download/v1.0.2/Temtem_Linux.tar.gz",
+     "size": 1743685,
+     "sha256": "e1c798fa797528d637549ed9111950ccf9f9b255c606948eb1c0ec836b7c1fc9"
+    }
+   ]
+  }
+ ]
+}

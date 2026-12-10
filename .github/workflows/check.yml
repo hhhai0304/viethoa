@@ -1,0 +1,38 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Content contract: every game page must declare how it is installed, every
+      # declared artifact must have a measured size and SHA-256, slugs and dates
+      # must be well formed. This writes nothing.
+      - name: Validate content
+        run: python3 build.py --check
+
+      - name: Regression tests
+        run: python3 -m unittest discover -s tests -v
+
+      # Generated HTML is committed for GitHub Pages, so a content edit that was
+      # never rebuilt must fail here instead of shipping a stale page.
+      - name: Generated output must be current
+        run: |
+          python3 build.py
+          if ! git diff --quiet; then
+            git diff --stat
+            echo "::error::generated output is stale — run: python3 build.py"
+            exit 1
+          fi
