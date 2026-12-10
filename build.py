@@ -61,19 +61,28 @@ def render_tabs(game: dict) -> str:
 
 
 def render_downloads(game: dict) -> str:
-    rel = game.get("release_url", "").replace("/releases/latest", "/releases/latest/download")
+    """Download cards come from the game's own assets list.
+
+    The old version hardcoded Temtem's filenames, so every other page linked to
+    assets its release did not have.
+    """
+    rel = game.get("release_url", "")
+    if "/releases/tag/" in rel:
+        base = rel.replace("/releases/tag/", "/releases/download/")
+    elif "/releases/latest" in rel:
+        base = rel.replace("/releases/latest", "/releases/latest/download")
+    else:
+        base = ""
     cards = []
-    for os_name, fname, hint in (
-        ("Windows", "Temtem_Windows.zip", "install.bat — tự dò thư mục Steam"),
-        ("Steam Deck / Linux", "Temtem_Linux.tar.gz", "bash install.sh — không cần sudo"),
-    ):
+    for a in game.get("assets") or []:
+        fname = a["file"]
         cards.append(
-            f'<a class="card" href="{escape(rel)}/{escape(fname)}" rel="noopener">'
-            f'<div class="os">{escape(os_name)}</div>'
+            f'<a class="card" href="{escape(base)}/{escape(fname)}" rel="noopener">'
+            f'<div class="os">{escape(ui_lang(a["os"]))}</div>'
             f'<div class="file">{escape(fname)}</div>'
-            f'<div class="hint">{escape(hint)}</div></a>'
+            f'<div class="hint">{escape(a.get("hint", ""))}</div></a>'
         )
-    return '<div class="dl">' + "".join(cards) + "</div>"
+    return '<div class="dl">' + "".join(cards) + "</div>" if cards else ""
 
 
 def render_screens(game: dict) -> str:

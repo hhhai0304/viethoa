@@ -1,0 +1,99 @@
+{
+ "slug": "fefw",
+ "name": "Fire Emblem: Fortune's Weave",
+ "platform": "Switch 2",
+ "cover": "static/fefw/cover.jpg",
+ "blurb": "Fire Emblem: Fortune's Weave — Việt hóa cho bản recomp trên PC và Steam Deck/handheld.",
+ "status": "Hoàn thành",
+ "version": "v1.0.0",
+ "updated": "2026-12-10",
+ "game_build": "131072",
+ "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.0",
+ "summary": "Bản Việt hóa cho Fire Emblem: Fortune's Weave chạy bằng bản recomp (fefw-recomp) trên PC và Steam Deck. Toàn bộ hội thoại, nhiệm vụ, mô tả kỹ năng/vật phẩm, menu đã được soát lại; tên nhân vật, địa danh, tên lớp, tên vật phẩm và kỹ năng giữ nguyên tiếng Anh.",
+ "intro": [
+  "Fire Emblem: Fortune's Weave là game chiến thuật theo lượt của Intelligent Systems, chạy trên Switch 2 và trên PC qua bản recomp mã nguồn mở fefw-recomp. Bản Việt hóa này thay phần chữ và font của game, không đụng vào dữ liệu gốc.",
+  "Toàn bộ 71.227 dòng có chữ đã được rà lại — sửa lỗi nghĩa, thống nhất cách xưng hô theo quan hệ nhân vật, và trả mọi tên riêng về đúng tiếng Anh."
+ ],
+ "highlights": [
+  "71.227 dòng đã soát, 523 tệp ngôn ngữ; 99,95% dòng qua kiểm tra cấu trúc (tag, placeholder, xuống dòng)",
+  "Mọi tên riêng, địa danh, tên lớp, tên vật phẩm/kỹ năng và chỉ số (Atk/Def/Avo…) giữ nguyên tiếng Anh",
+  "557 tên riêng từng bị phiên âm sai đã được trả lại (Cai, Theodora, Talimun, Saramis, …); tên vật phẩm kiểu “Teff” được sửa về “cà phê”",
+  "Chấm câu và cách ngắt dòng theo đúng khung thoại; dấu tiếng Việt hiển thị đầy đủ",
+  "Chỉ là một thư mục trong mods/ — không sửa tệp nào của game, gỡ bằng cách đổi tên thư mục"
+ ],
+ "naming_policy": "Tên nhân vật, địa danh, tên lớp, tên vật phẩm/kỹ năng và chỉ số giữ nguyên tiếng Anh — để bạn tra wiki, xem hướng dẫn build hay nói chuyện với cộng đồng quốc tế mà không lệch thuật ngữ.",
+ "screens": [
+  {
+   "src": "static/fefw/title.jpg",
+   "alt": "Màn hình tiêu đề Fire Emblem: Fortune's Weave với dòng chữ ký Việt hóa",
+   "caption": "Màn hình tiêu đề"
+  },
+  {
+   "src": "static/fefw/ingame.jpg",
+   "alt": "Chú thích lớp nhân vật trong game bằng tiếng Việt, tên lớp giữ tiếng Anh",
+   "caption": "Chú thích lớp nhân vật — tên lớp giữ tiếng Anh"
+  }
+ ],
+ "assets": [
+  {
+   "os": "windows",
+   "file": "FEFW.Viet.Hoa.v1.0.0.zip",
+   "hint": "chép thư mục viet-hoa vào mods/"
+  },
+  {
+   "os": "deck",
+   "file": "FEFW.Viet.Hoa.v1.0.0.zip",
+   "hint": "giải nén vào ~/Games/fefw-recomp/mods/"
+  }
+ ],
+ "install": {
+  "windows": [
+   "Tải <code>FEFW.Viet.Hoa.v1.0.0.zip</code> (~7,6 MB) và giải nén.",
+   "Mở thư mục cài game (nơi có <code>fefw.exe</code>), vào tiếp thư mục <code>mods</code>.",
+   "Chép nguyên thư mục <code>viet-hoa</code> vào <code>mods\\</code>.",
+   "Chạy game. Trong <code>fefw.log</code> sẽ có dòng <code>mods: viet-hoa: RomFS from …</code> và <code>1 RomFS mod(s), 533 files</code> — đó là dấu hiệu mod đã nạp."
+  ],
+  "deck": [
+   "Tải <code>FEFW.Viet.Hoa.v1.0.0.zip</code> rồi giải nén.",
+   "Chuyển thư mục <code>viet-hoa</code> vào <code>~/Games/fefw-recomp/mods/</code> (máy Steam Deck/handheld đang chạy Bazzite).",
+   "Mở game; <code>fefw.log</code> phải ghi <code>1 RomFS mod(s), 533 files from mods</code>.",
+   "Tuyệt đối không để một thư mục mod khác cạnh nó — mod nạp theo thứ tự tên và cái sau sẽ đè cái trước."
+  ]
+ },
+ "uninstall": [
+  "Đổi tên thư mục <code>viet-hoa</code> thành <code>_viet-hoa</code> (tiền tố <code>_</code> là tắt mod), hoặc xoá hẳn.",
+  "Không cần khôi phục tệp game: bản Việt hóa không sửa gì trong thư mục cài ngoài <code>mods/</code>."
+ ],
+ "faq": [
+  {
+   "q": "Có cần bản game tiếng Anh không?",
+   "a": "Có. Bản Việt hóa thay tệp trong RomFS tiếng Anh (<code>Msg/USen</code>); nếu bạn chọn ngôn ngữ khác trong game thì bản dịch không hiện."
+  },
+  {
+   "q": "Có chạy trên máy Switch thật không?",
+   "a": "Gói này dành cho bản recomp trên PC/Steam Deck (thư mục <code>mods/</code>). Trên máy thật cần chép theo đường dẫn LayeredFS tương ứng."
+  },
+  {
+   "q": "Có làm hỏng save không?",
+   "a": "Không. Mod chỉ chứa font và tệp chữ; save nằm ở thư mục <code>save/</code> của bản cài."
+  },
+  {
+   "q": "Vì sao tên nhân vật không dịch?",
+   "a": "Đó là quy ước của bản dịch: tên riêng, địa danh, tên lớp, vật phẩm và kỹ năng giữ tiếng Anh để tra wiki và build guide không lệch."
+  }
+ ],
+ "changelog": [
+  {
+   "version": "v1.0.0",
+   "date": "2026-12-10",
+   "items": [
+    "Phát hành đầu tiên: 71.227 dòng / 523 tệp đã soát",
+    "Trả toàn bộ tên riêng, địa danh, tên lớp và vật phẩm về tiếng Anh (2.742 dòng bảng tên, 4.988 chỗ trong thoại)",
+    "Sửa lỗi tên vật phẩm: họ “Teff” → “cà phê”, “Salamis” → “Saramis”",
+    "Bổ sung 97 tệp từng bị bỏ sót; xoá block tiếng Hàn và ký tự lạ do bản dịch trước để lại",
+    "Chèn chữ ký bản dịch ở màn hình tiêu đề"
+   ]
+  }
+ ],
+ "page_updated": "2026-12-10"
+}
