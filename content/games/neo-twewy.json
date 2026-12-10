@@ -1,92 +1,99 @@
 {
-  "slug": "neo-twewy",
-  "name": "NEO: The World Ends with You",
-  "platform": "PC",
-  "cover": "static/neo/cover.jpg",
-  "blurb": "Shibuya, Trò chơi Tử thần và ba tuần định mệnh — nay đã có tiếng Việt trọn vẹn.",
-  "status": "Hoàn thành",
-  "version": "v1.0.1",
-  "updated": "2026-12-03",
-  "game_build": "20270456",
-  "appid": 1647550,
-  "steam_url": "https://store.steampowered.com/app/1647550/",
-  "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/neo-v1.0.1",
-  "summary": "Bản Việt hóa tiếng Việt cho NEO: The World Ends with You trên PC (Steam). Toàn bộ hội thoại ba tuần và Another Day, menu, thiết lập, huy hiệu, trang phục, đồ ăn, mạng xã hội, ghi chú và Secret Report đã được dịch; tên riêng, địa danh, tên item và skill giữ nguyên tiếng Anh.",
-  "intro": [
-    "NEO: The World Ends with You là phần tiếp nối của The World Ends with You, phát triển bởi h.a.n.d. và Square Enix, ra mắt trên Steam năm 2021. Game chưa có tiếng Việt chính thức — đây là bản dịch độc lập, làm 100% từ đầu, không dựa trên bản dịch của nhóm nào khác.",
-    "Bản dịch thay bảng text tiếng Anh và nạp glyph tiếng Việt vào toàn bộ font của game (65 bundle + resources.assets). Không cần BepInEx, không DLL, không launch option, không can thiệp save."
-  ],
-  "highlights": [
-    "Toàn bộ hội thoại 3 tuần + Another Day, menu, thiết lập và màn hình phụ đã dịch",
-    "Huy hiệu, trang phục, đồ ăn, mạng xã hội, ghi chú, TIPS và Secret Report đều có tiếng Việt",
-    "v1.0.1: nạp glyph tiếng Việt vào cả 65 bundle font của game nên dấu đúng chiều, đúng cỡ ở mọi màn hình",
-    "Tên nhân vật, địa danh, tên item/skill/brand/nhạc giữ nguyên tiếng Anh",
-    "Không cần BepInEx / DLL / launch option; cài bằng cách chép file",
-    "Gỡ cài bằng Steam → Verify integrity, không cần công cụ"
-  ],
-  "naming_policy": "Tên nhân vật, địa danh, tên huy hiệu, trang phục, món ăn, thương hiệu, bài nhạc, skill và enemy giữ nguyên tiếng Anh — để bạn tra wiki, xem hướng dẫn build hay nói chuyện với cộng đồng quốc tế mà không lệch thuật ngữ.",
-  "screens": [
-    {
-      "src": "../static/neo/title.jpg",
-      "alt": "Màn hình tiêu đề NEO: The World Ends with You với dòng Nhấn phím bất kỳ và chữ ký Việt hóa bởi viethoa.haiho.net",
-      "caption": "Màn hình tiêu đề — chữ ký Việt hóa"
-    },
-    {
-      "src": "../static/neo/menu.jpg",
-      "alt": "Hộp thoại xác nhận Bắt đầu trò chơi mới với hai lựa chọn Có và Không",
-      "caption": "Menu xác nhận"
-    },
-    {
-      "src": "../static/neo/item.jpg",
-      "alt": "Mô tả vật phẩm Legendary Headphones bằng tiếng Việt trong game",
-      "caption": "Mô tả vật phẩm trong game"
-    }
-  ],
-  "changelog": [
-    {
-      "version": "v1.0.0",
-      "date": "2026-12-02",
-      "items": [
-        "Bản phát hành đầu tiên: dịch toàn bộ 30.191 dòng text của game",
-        "Font tiếng Việt cho màn hình tiêu đề, menu và hộp thoại",
-        "Chữ ký Việt hóa ở dòng copyright màn hình tiêu đề"
-      ]
-    }
-  ],
-  "install": {
-    "windows": [
-      "Tải <code>NEO The World Ends with You Viet Hoa.zip</code> (~8 MB).",
-      "Tắt hẳn game và Steam nếu đang mở.",
-      "Sao lưu hai file gốc: <code>NEO The World Ends with You_Data/StreamingAssets/Assets/67108cff.unity3d</code> và <code>NEO The World Ends with You_Data/resources.assets</code>.",
-      "Giải nén zip vào thư mục cài game, chọn <em>Merge</em> / <em>Copy and replace</em> — cấu trúc thư mục trong zip đã đúng sẵn.",
-      "Chạy game từ Steam; không cần BepInEx, DLL hay launch option."
-    ],
-    "deck": [
-      "Vào Desktop Mode, giải nén zip rồi chép hai file vào thư mục cài game (Steam → Temtem tương ứng → Quản lý → Xem file cục bộ).",
-      "Hoặc dùng bản delta: <code>vhpatch.py apply --patch &lt;patch&gt; --src &lt;file gốc&gt; --out &lt;file&gt;</code> nếu muốn tải ít hơn."
-    ]
+ "slug": "neo-twewy",
+ "name": "NEO: The World Ends with You",
+ "platform": "PC",
+ "cover": "static/neo/cover.jpg",
+ "blurb": "Shibuya, Trò chơi Tử thần và ba tuần định mệnh — nay đã có tiếng Việt trọn vẹn.",
+ "status": "Hoàn thành",
+ "version": "v1.0.1",
+ "updated": "2026-12-03",
+ "game_build": "20270456",
+ "appid": 1647550,
+ "steam_url": "https://store.steampowered.com/app/1647550/",
+ "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/neo-v1.0.1",
+ "summary": "Bản Việt hóa tiếng Việt cho NEO: The World Ends with You trên PC (Steam). Toàn bộ hội thoại ba tuần và Another Day, menu, thiết lập, huy hiệu, trang phục, đồ ăn, mạng xã hội, ghi chú và Secret Report đã được dịch; tên riêng, địa danh, tên item và skill giữ nguyên tiếng Anh.",
+ "intro": [
+  "NEO: The World Ends with You là phần tiếp nối của The World Ends with You, phát triển bởi h.a.n.d. và Square Enix, ra mắt trên Steam năm 2021. Game chưa có tiếng Việt chính thức — đây là bản dịch độc lập, làm 100% từ đầu, không dựa trên bản dịch của nhóm nào khác.",
+  "Bản dịch thay bảng text tiếng Anh và nạp glyph tiếng Việt vào toàn bộ font của game (65 bundle + resources.assets). Không cần BepInEx, không DLL, không launch option, không can thiệp save."
+ ],
+ "highlights": [
+  "Toàn bộ hội thoại 3 tuần + Another Day, menu, thiết lập và màn hình phụ đã dịch",
+  "Huy hiệu, trang phục, đồ ăn, mạng xã hội, ghi chú, TIPS và Secret Report đều có tiếng Việt",
+  "v1.0.1: nạp glyph tiếng Việt vào cả 65 bundle font của game nên dấu đúng chiều, đúng cỡ ở mọi màn hình",
+  "Tên nhân vật, địa danh, tên item/skill/brand/nhạc giữ nguyên tiếng Anh",
+  "Không cần BepInEx / DLL / launch option; cài bằng cách chép file",
+  "Gỡ cài bằng Steam → Verify integrity, không cần công cụ"
+ ],
+ "naming_policy": "Tên nhân vật, địa danh, tên huy hiệu, trang phục, món ăn, thương hiệu, bài nhạc, skill và enemy giữ nguyên tiếng Anh — để bạn tra wiki, xem hướng dẫn build hay nói chuyện với cộng đồng quốc tế mà không lệch thuật ngữ.",
+ "screens": [
+  {
+   "src": "../static/neo/title.jpg",
+   "alt": "Màn hình tiêu đề NEO: The World Ends with You với dòng Nhấn phím bất kỳ và chữ ký Việt hóa bởi viethoa.haiho.net",
+   "caption": "Màn hình tiêu đề — chữ ký Việt hóa"
   },
-  "uninstall": [
-    "Chép lại hai file đã sao lưu, hoặc Steam → chuột phải game → <em>Thuộc tính</em> → <em>Tệp đã cài đặt</em> → <strong>Xác minh tính toàn vẹn của tệp trò chơi</strong>.",
-    "Save không bị ảnh hưởng: bản Việt hóa không ghi vào thư mục save."
+  {
+   "src": "../static/neo/menu.jpg",
+   "alt": "Hộp thoại xác nhận Bắt đầu trò chơi mới với hai lựa chọn Có và Không",
+   "caption": "Menu xác nhận"
+  },
+  {
+   "src": "../static/neo/item.jpg",
+   "alt": "Mô tả vật phẩm Legendary Headphones bằng tiếng Việt trong game",
+   "caption": "Mô tả vật phẩm trong game"
+  }
+ ],
+ "changelog": [
+  {
+   "version": "v1.0.0",
+   "date": "2026-12-02",
+   "items": [
+    "Bản phát hành đầu tiên: dịch toàn bộ 30.191 dòng text của game",
+    "Font tiếng Việt cho màn hình tiêu đề, menu và hộp thoại",
+    "Chữ ký Việt hóa ở dòng copyright màn hình tiêu đề"
+   ]
+  }
+ ],
+ "install": {
+  "windows": [
+   "Tải <code>NEO The World Ends with You Viet Hoa.zip</code> (~8 MB).",
+   "Tắt hẳn game và Steam nếu đang mở.",
+   "Sao lưu hai file gốc: <code>NEO The World Ends with You_Data/StreamingAssets/Assets/67108cff.unity3d</code> và <code>NEO The World Ends with You_Data/resources.assets</code>.",
+   "Giải nén zip vào thư mục cài game, chọn <em>Merge</em> / <em>Copy and replace</em> — cấu trúc thư mục trong zip đã đúng sẵn.",
+   "Chạy game từ Steam; không cần BepInEx, DLL hay launch option."
   ],
-  "faq": [
-    {
-      "q": "Bản Việt hóa có làm hỏng save không?",
-      "a": "Không. Patch chỉ thay bảng text và file font; thư mục save <code>Documents/My Games/NEO The World Ends with You</code> không bị chạm tới."
-    },
-    {
-      "q": "Vì sao tên nhân vật, item vẫn là tiếng Anh?",
-      "a": "Đó là quy ước của bản dịch: tên riêng, địa danh, tên item/skill/brand/nhạc/enemy giữ nguyên để bạn tra wiki và nói chuyện với cộng đồng quốc tế."
-    },
-    {
-      "q": "Có cần chọn ngôn ngữ trong game không?",
-      "a": "Bản dịch thay thẳng bảng text tiếng Anh, nên cứ để ngôn ngữ English là ra tiếng Việt."
-    },
-    {
-      "q": "Steam Deck có chạy được không?",
-      "a": "Được. Chỉ là chép hai file dữ liệu, không phụ thuộc Windows."
-    }
-  ],
-  "page_updated": "2026-12-02"
+  "deck": [
+   "Vào Desktop Mode, giải nén zip rồi chép hai file vào thư mục cài game (Steam → Temtem tương ứng → Quản lý → Xem file cục bộ).",
+   "Hoặc dùng bản delta: <code>vhpatch.py apply --patch &lt;patch&gt; --src &lt;file gốc&gt; --out &lt;file&gt;</code> nếu muốn tải ít hơn."
+  ]
+ },
+ "uninstall": [
+  "Chép lại hai file đã sao lưu, hoặc Steam → chuột phải game → <em>Thuộc tính</em> → <em>Tệp đã cài đặt</em> → <strong>Xác minh tính toàn vẹn của tệp trò chơi</strong>.",
+  "Save không bị ảnh hưởng: bản Việt hóa không ghi vào thư mục save."
+ ],
+ "faq": [
+  {
+   "q": "Bản Việt hóa có làm hỏng save không?",
+   "a": "Không. Patch chỉ thay bảng text và file font; thư mục save <code>Documents/My Games/NEO The World Ends with You</code> không bị chạm tới."
+  },
+  {
+   "q": "Vì sao tên nhân vật, item vẫn là tiếng Anh?",
+   "a": "Đó là quy ước của bản dịch: tên riêng, địa danh, tên item/skill/brand/nhạc/enemy giữ nguyên để bạn tra wiki và nói chuyện với cộng đồng quốc tế."
+  },
+  {
+   "q": "Có cần chọn ngôn ngữ trong game không?",
+   "a": "Bản dịch thay thẳng bảng text tiếng Anh, nên cứ để ngôn ngữ English là ra tiếng Việt."
+  },
+  {
+   "q": "Steam Deck có chạy được không?",
+   "a": "Được. Chỉ là chép hai file dữ liệu, không phụ thuộc Windows."
+  }
+ ],
+ "page_updated": "2026-12-02",
+ "assets": [
+  {
+   "os": "windows",
+   "file": "NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.1.zip",
+   "hint": "install.bat — tự dò thư mục cài"
+  }
+ ]
 }
