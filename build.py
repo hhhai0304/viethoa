@@ -96,9 +96,11 @@ def render_wiki(game: dict) -> str:
         f'<div class="file">{escape(wiki.get("label", wiki["url"]))}</div>'
         f'<div class="hint">{escape(wiki.get("blurb", ""))}</div></a>'
     )
-    return ("\n<section id=\"wiki\">\n  <h2>Wiki hỗ trợ chơi game</h2>\n"
-            "  <p>Tra cứu dữ liệu game bằng tiếng Việt: " + escape(wiki.get("title", "")) +
-            " — tra tên, chỉ số, bản đồ, nhiệm vụ mà không phải mở wiki tiếng Anh.</p>\n"
+    return ("\n<section id=\"wiki\">\n  <h2>Wiki tiếng Việt</h2>\n"
+            "  <p>Wiki tiếng Việt của " + escape(game["name"]) +
+            (" — " + escape(wiki["title"]) if wiki.get("title") else "") +
+            ": tra tên, chỉ số, bản đồ và nhiệm vụ ngay bằng tiếng Việt, "
+            "khỏi phải mở wiki tiếng Anh.</p>\n"
             '  <div class="dl">' + card + "</div>\n</section>\n")
 
 
