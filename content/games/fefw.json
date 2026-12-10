@@ -24,12 +24,12 @@
  "naming_policy": "Tên nhân vật, địa danh, tên lớp, tên vật phẩm/kỹ năng và chỉ số giữ nguyên tiếng Anh — để bạn tra wiki, xem hướng dẫn build hay nói chuyện với cộng đồng quốc tế mà không lệch thuật ngữ.",
  "screens": [
   {
-   "src": "static/fefw/title.jpg",
+   "src": "../static/fefw/title.jpg",
    "alt": "Màn hình tiêu đề Fire Emblem: Fortune's Weave với dòng chữ ký Việt hóa",
    "caption": "Màn hình tiêu đề"
   },
   {
-   "src": "static/fefw/ingame.jpg",
+   "src": "../static/fefw/ingame.jpg",
    "alt": "Chú thích lớp nhân vật trong game bằng tiếng Việt, tên lớp giữ tiếng Anh",
    "caption": "Chú thích lớp nhân vật — tên lớp giữ tiếng Anh"
   }
