@@ -14,6 +14,8 @@ import subprocess
 import sys
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -193,6 +195,15 @@ class RenderedOutput(unittest.TestCase):
 
 
 class PublishedSite(unittest.TestCase):
+    def test_asset_url_is_independent_of_checkout_line_endings(self):
+        with TemporaryDirectory() as tmp, patch.object(build, "STATIC", Path(tmp)):
+            style = Path(tmp) / "style.css"
+            content = b"body {\n  color: black;\n}\n"
+            style.write_bytes(content)
+            lf_url = build.asset_url(style.name)
+            style.write_bytes(content.replace(b"\n", b"\r\n"))
+            self.assertEqual(build.asset_url(style.name), lf_url)
+
     def test_generated_pages_are_current_and_deterministic(self):
         """Regenerating must not change a byte: generated output is committed."""
         site, games, names, assets = build.load_all()
