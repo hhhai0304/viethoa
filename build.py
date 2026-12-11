@@ -109,12 +109,15 @@ def load(path: Path):
         return json.load(fh)
 
 
-def dump(path: Path, obj) -> None:
-    path.write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+def write_output(path: Path, text: str) -> None:
+    # Keep generated files byte-identical on Windows and Linux.
+    path.write_bytes(text.encode("utf-8"))
 
 
 def asset_url(name: str) -> str:
-    digest = hashlib.sha256((STATIC / name).read_bytes()).hexdigest()[:12]
+    # CSS and JS may be checked out with CRLF, but Pages serves the LF blobs.
+    data = (STATIC / name).read_bytes().replace(b"\r\n", b"\n")
+    digest = hashlib.sha256(data).hexdigest()[:12]
     return f"static/{name}?v={digest}"
 
 
@@ -808,11 +811,11 @@ def main(argv: list[str] | None = None) -> int:
         print(f"ok: {len(games)} game(s) valid, {sum(len(g['assets']) for g in games)} artifact(s)")
         return 0
 
-    (ROOT / "index.html").write_text(hub_page(site, games), encoding="utf-8")
+    write_output(ROOT / "index.html", hub_page(site, games))
     for game in games:
         d = ROOT / game["slug"]
         d.mkdir(exist_ok=True)
-        (d / "index.html").write_text(game_page(site, game, assets), encoding="utf-8")
+        write_output(d / "index.html", game_page(site, game, assets))
 
     base = site["base_url"].rstrip("/")
     urls = [f"{base}/"] + [f"{base}/{g['slug']}/" for g in games]
@@ -823,14 +826,14 @@ def main(argv: list[str] | None = None) -> int:
             else max(x.get("page_updated") or x["updated"] for x in games)
         sitemap.append(f"  <url><loc>{escape(u)}</loc><lastmod>{last}</lastmod></url>")
     sitemap.append("</urlset>")
-    (ROOT / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8")
-    (ROOT / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
-    dump(MANIFEST, release_manifest(site, games, assets))
+    write_output(ROOT / "sitemap.xml", "\n".join(sitemap) + "\n")
+    write_output(ROOT / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n")
+    write_output(MANIFEST, json.dumps(release_manifest(site, games, assets),
+                                     ensure_ascii=False, indent=1) + "\n")
 
     if site.get("custom_domain"):
-        (ROOT / "CNAME").write_text(site["custom_domain"] + "\n", encoding="utf-8")
-    (ROOT / ".nojekyll").write_text("", encoding="utf-8")
+        write_output(ROOT / "CNAME", site["custom_domain"] + "\n")
+    write_output(ROOT / ".nojekyll", "")
 
     print(f"built: index.html + {len(games)} game page(s), sitemap, robots, releases.json")
     return 0
