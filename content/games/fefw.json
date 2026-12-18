@@ -5,10 +5,10 @@
  "cover": "static/fefw/cover.jpg",
  "blurb": "Fire Emblem: Fortune's Weave — Việt hóa cho bản recomp trên PC và Steam Deck/handheld.",
  "status": "Hoàn thành",
- "version": "v1.0.0",
- "updated": "2026-12-10",
+ "version": "v1.0.1",
+ "updated": "2026-12-18",
  "game_build": "131072",
- "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.0",
+ "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.1",
  "wiki_url": "https://fe.haiho.net/",
  "summary": "Bản Việt hóa cho Fire Emblem: Fortune's Weave chạy bằng bản recomp (fefw-recomp) trên PC và Steam Deck. Toàn bộ hội thoại, nhiệm vụ, mô tả kỹ năng/vật phẩm, menu đã được soát lại; tên nhân vật, địa danh, tên lớp, tên vật phẩm và kỹ năng giữ nguyên tiếng Anh.",
  "intro": [
@@ -16,6 +16,7 @@
   "Toàn bộ 71.227 dòng có chữ đã được rà lại — sửa lỗi nghĩa, thống nhất cách xưng hô theo quan hệ nhân vật, và trả mọi tên riêng về đúng tiếng Anh."
  ],
  "highlights": [
+  "Bản v1.0.1 rà lại toàn bộ cách xưng hô (4 tuyến, camp, support, battle): 1.107 dòng / 110 tệp được thống nhất",
   "71.227 dòng đã soát, 523 tệp ngôn ngữ; 99,95% dòng qua kiểm tra cấu trúc (tag, placeholder, xuống dòng)",
   "Mọi tên riêng, địa danh, tên lớp, tên vật phẩm/kỹ năng và chỉ số (Atk/Def/Avo…) giữ nguyên tiếng Anh",
   "557 tên riêng từng bị phiên âm sai đã được trả lại (Cai, Theodora, Talimun, Saramis, …); tên vật phẩm kiểu “Teff” được sửa về “cà phê”",
@@ -38,25 +39,25 @@
  "assets": [
   {
    "os": "windows",
-   "file": "FEFW.Viet.Hoa.v1.0.0.zip",
+   "file": "FEFW.Viet.Hoa.v1.0.1.zip",
    "hint": "chép thư mục viet-hoa vào mods/"
   },
   {
    "os": "deck",
-   "file": "FEFW.Viet.Hoa.v1.0.0.zip",
-   "hint": "giải nén vào ~/Games/fefw-recomp/mods/"
+   "file": "FEFW.Viet.Hoa.v1.0.1.zip",
+   "hint": "chép viet-hoa vào mods/ của bản cài fefw-recomp"
   }
  ],
  "install": {
   "windows": [
-   "Tải <code>FEFW.Viet.Hoa.v1.0.0.zip</code> (dung lượng và SHA-256 ở thẻ tải phía trên) và giải nén.",
+   "Tải <code>FEFW.Viet.Hoa.v1.0.1.zip</code> (dung lượng và SHA-256 ở thẻ tải phía trên) và giải nén.",
    "Mở thư mục cài game (nơi có <code>fefw.exe</code>), vào tiếp thư mục <code>mods</code>.",
    "Chép nguyên thư mục <code>viet-hoa</code> vào <code>mods\\</code>.",
    "Chạy game. Trong <code>fefw.log</code> sẽ có dòng <code>mods: viet-hoa: RomFS from …</code> và <code>1 RomFS mod(s), 533 files</code> — đó là dấu hiệu mod đã nạp."
   ],
   "deck": [
-   "Tải <code>FEFW.Viet.Hoa.v1.0.0.zip</code> rồi giải nén.",
-   "Chuyển thư mục <code>viet-hoa</code> vào <code>~/Games/fefw-recomp/mods/</code> (máy Steam Deck/handheld đang chạy Bazzite).",
+   "Tải <code>FEFW.Viet.Hoa.v1.0.1.zip</code> rồi giải nén.",
+   "Chuyển thư mục <code>viet-hoa</code> vào thư mục <code>mods/</code> của bản cài <code>fefw-recomp</code> (ví dụ <code>~/Games/Recomp Library/fefw-recomp/mods/</code> hoặc <code>~/Games/fefw-recomp/mods/</code>).",
    "Mở game; <code>fefw.log</code> phải ghi <code>1 RomFS mod(s), 533 files from mods</code>.",
    "Tuyệt đối không để một thư mục mod khác cạnh nó — mod nạp theo thứ tự tên và cái sau sẽ đè cái trước."
   ]
@@ -85,6 +86,15 @@
  ],
  "changelog": [
   {
+   "version": "v1.0.1",
+   "date": "2026-12-18",
+   "items": [
+    "Thống nhất cách xưng hô toàn game: 1.107 dòng / 110 tệp (Cai–Castor–Aurora, Tialla/Peter, Theodora/Bertrand/Leda/Buccar/Orchel, Esmeralda–Dietrich–Fabio–Mikaela, Ism và các nhân vật đồng hành)",
+    "Sửa các câu lẫn huynh/muội, ta/tôi, Ngài/Người/Ngươi trong hội thoại chính, camp, support và battle",
+    "Cập nhật chữ ký màn hình tiêu đề lên v1.0.1"
+   ]
+  },
+  {
    "version": "v1.0.0",
    "date": "2026-12-10",
    "items": [
@@ -96,7 +106,7 @@
    ]
   }
  ],
- "page_updated": "2026-12-10",
+ "page_updated": "2026-12-18",
  "installation": {
   "type": "mod",
   "host": "bản recomp PC (Windows và Steam Deck)",
