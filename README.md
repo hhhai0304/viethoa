@@ -13,6 +13,7 @@ hoặc bộ mod tuỳ theo từng game — không phải game nào cũng cùng m
 | [NEO: The World Ends with You](https://hhhai0304.github.io/viethoa/neo-twewy/) | PC (Windows, Steam Deck) | v1.0.1 | chép đè tệp dữ liệu |
 | [Fae Tactics](https://hhhai0304.github.io/viethoa/faetactics/) | PC (Windows) | v1.0.0 | `py -3 install.py` |
 | [Fire Emblem: Fortune's Weave](https://hhhai0304.github.io/viethoa/fefw/) | bản recomp PC (Windows, Steam Deck) | v1.0.0 | chép thư mục vào `mods/` |
+| [Unicorn Overlord](https://hhhai0304.github.io/viethoa/unicornoverlord/) | bản recomp PC (ASIA 1.05) | v1.0.0 | `py -3 install.py --game "<thư mục game>"` |
 
 ## Cấu trúc repo
 

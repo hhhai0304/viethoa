@@ -43,6 +43,13 @@
    "url": "https://github.com/hhhai0304/viethoa/releases/download/troubleshooter-v1.0.0/Troubleshooter.Viet.Hoa.v1.0.0.zip",
    "releaseTag": "troubleshooter-v1.0.0",
    "checkedFrom": "github release asset digest"
+  },
+  "unicornoverlord/UnicornOverlord.Viet.Hoa.v1.0.0.7z": {
+   "size": 187155626,
+   "sha256": "e9fe8d7bcbf1b9429f2ff266c537835d5db51b2cbb7ebc9ba2e9c80df906f5a1",
+   "url": "https://github.com/hhhai0304/viethoa/releases/download/unicornoverlord-v1.0.0/UnicornOverlord.Viet.Hoa.v1.0.0.7z",
+   "releaseTag": "unicornoverlord-v1.0.0",
+   "checkedFrom": "github release asset digest"
   }
  }
 }

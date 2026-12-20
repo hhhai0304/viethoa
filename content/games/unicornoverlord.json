@@ -1,0 +1,97 @@
+{
+ "slug": "unicornoverlord",
+ "name": "Unicorn Overlord",
+ "platform": "Switch",
+ "cover": "static/unicornoverlord/cover.jpg",
+ "blurb": "Unicorn Overlord — Việt hóa cho bản recomp PC (dump ASIA 1.05), cài bằng installer overlay RomFS.",
+ "status": "Hoàn thành",
+ "version": "v1.0.0",
+ "updated": "2026-12-20",
+ "game_build": "262144",
+ "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/unicornoverlord-v1.0.0",
+ "summary": "Bản Việt hóa cho Unicorn Overlord chạy bằng bản recomp PC (uo-pc-recomp, dump ASIA 1.05). Gói dựa trên bản Việt hóa cũ, bổ sung chữ ký viethoa.haiho.net, sửa nhãn menu lỗi, dịch tiêu đề nhiệm vụ/thành tích còn tiếng Anh, xoá watermark nhóm cũ và kiểm tra lại bằng QA + judge.",
+ "intro": [
+  "Unicorn Overlord là game chiến thuật chiến đấu theo thời gian thực của Vanillaware. Bản Việt hóa này dành cho bản recomp PC (uo-pc-recomp) dựng từ dump ASIA 1.05 (title 010054B01AD92000, build 262144), dùng lại phần chữ của gói Việt hóa cũ và sửa các lỗi hiển thị/nội dung phát hiện khi rà soát.",
+  "Installer chép overlay RomFS, bật ROMFS_MODS trong uo.ini và vá 1 byte trong uo.exe để nhánh tiếng Anh nạp Unicorn_US.CPK — không thay đổi save hay dữ liệu gốc khác."
+ ],
+ "highlights": [
+  "Chữ ký chính thức: Việt hóa bởi viethoa.haiho.net · v1.0.0 · build 262144 — hiện ở màn hình cảnh báo khởi động, credit mở đầu và staff roll",
+  "Xoá watermark/credit của nhóm cũ trong UcScriptMsgConv và khôi phục các dòng credit gốc (ATLUS, BASISCAPE, VANILLAWARE)",
+  "Sửa nhãn menu hệ thống bị lỗi mã hoá (Trò Chơi Mới, Tùy Chọn, Thư Viện, Hệ Thống, Giấy Phép, Ghi Công, Phần Bổ Sung, Tạm Dừng, Điểm Số...)",
+  "Dịch 103 thành tích (UcTrophyList) và 101 dòng tiêu đề nhiệm vụ/bản đồ còn tiếng Anh (UcQuestList)",
+  "Xoá ký tự CJK/zero-width sót lại, sửa markup màu và ^name^ bị lỗi ở 10 bảng FMS",
+  "Boot kiểm chứng trên recomp: RomFS overlay nạp 2 tệp (1 thêm mới), boot: passed; save/profile cũ giữ nguyên"
+ ],
+ "naming_policy": "Tên nhân vật, địa danh, phe phái và tên quốc gia giữ tiếng Anh; các thuật ngữ lớp/kỹ năng/vật phẩm dùng cách gọi tiếng Việt đã có của bản dịch cũ để tránh lệch giữa hội thoại và bảng chỉ số.",
+ "screens": [
+  {
+   "src": "../static/unicornoverlord/title.jpg",
+   "alt": "Màn hình nền Unicorn Overlord trong bản recomp PC",
+   "caption": "Màn hình tiêu đề"
+  },
+  {
+   "src": "../static/unicornoverlord/signature.jpg",
+   "alt": "Màn hình cảnh báo khởi động với dòng chữ ký Việt hóa bởi viethoa.haiho.net v1.0.0 build 262144",
+   "caption": "Chữ ký bản Việt hóa ở màn hình khởi động"
+  }
+ ],
+ "assets": [
+  {
+   "os": "windows",
+   "file": "UnicornOverlord.Viet.Hoa.v1.0.0.7z",
+   "hint": "giải nén, chạy install.py --game \"<thư mục game>\""
+  }
+ ],
+ "install": {
+  "windows": [
+   "Tải <code>UnicornOverlord.Viet.Hoa.v1.0.0.7z</code> (dung lượng và SHA-256 ở thẻ tải phía trên) và giải nén bằng 7-Zip / Windows 11.",
+   "Đóng game. Mở terminal tại thư mục vừa giải nén và chạy <code>py -3 install.py --game \"F:\\Recomps\\unicorn-overlord-recomp\"</code> (thay bằng thư mục cài game của bạn).",
+   "Installer sẽ chép <code>VH-UnicornOverlord</code> vào <code>romfs-mods\\</code>, sửa <code>uo.ini</code>, vá 1 byte <code>uo.exe</code> và sao lưu bản gốc vào <code>.vh-backup\\</code>.",
+   "Chạy game. Màn hình cảnh báo khởi động sẽ hiện dòng <code>Việt hóa bởi viethoa.haiho.net · v1.0.0 · build 262144</code>."
+  ]
+ },
+ "uninstall": [
+  "Chạy <code>py -3 install.py --restore --game \"<thư mục game>\"</code> để khôi phục <code>uo.exe</code>, <code>uo.ini</code>, <code>uo-install.json</code> và xoá <code>romfs-mods\\VH-UnicornOverlord</code>.",
+  "Hoặc tự khôi phục 3 tệp từ <code>.vh-backup\\</code> rồi xoá thư mục mod."
+ ],
+ "faq": [
+  {
+   "q": "Cần phiên bản game nào?",
+   "a": "Bản recomp PC <code>uo-pc-recomp</code> dựng từ dump ASIA 1.05 (title 010054B01AD92000). Nếu Setup/Update build lại <code>uo.exe</code>, chạy lại installer hoặc dùng <code>--overlay-only</code>."
+  },
+  {
+   "q": "Vì sao installer phải vá uo.exe?",
+   "a": "Bản ASIA 1.05 chỉ định tuyến tiếng Hàn/Trung vào CPK ngôn ngữ; tiếng Anh rơi vào nhánh Traditional Chinese nên không nạp <code>Unicorn_US.CPK</code>. Một byte tại offset <code>0x79EDD</code> (07 → 01) chuyển mặc định sang tiếng Anh; installer có kiểm tra hash trước khi vá."
+  },
+  {
+   "q": "Có làm mất save không?",
+   "a": "Không. Mod chỉ thay tệp chữ/hiển thị; thư mục <code>profile/</code> và save không bị đụng tới."
+  },
+  {
+   "q": "Tên nhân vật có được Việt hoá không?",
+   "a": "Không. Tên riêng và địa danh giữ tiếng Anh theo bản gốc để bạn tra wiki và bàn luận không lệch thuật ngữ."
+  }
+ ],
+ "changelog": [
+  {
+   "version": "v1.0.0",
+   "date": "2026-12-20",
+   "items": [
+    "Phát hành đầu tiên cho bản recomp PC ASIA 1.05: overlay RomFS + installer",
+    "Gắn chữ ký viethoa.haiho.net · v1.0.0 · build 262144 vào màn hình khởi động, credit mở đầu và staff roll",
+    "Xoá watermark nhóm cũ; khôi phục credit gốc ATLUS/BASISCAPE/VANILLAWARE",
+    "Sửa 45 dòng lỗi mã hoá/menu, dịch 103 thành tích và 101 dòng tiêu đề nhiệm vụ còn tiếng Anh",
+    "Xoá ký tự CJK/zero-width và sửa markup lỗi ở 10 bảng FMS"
+   ]
+  }
+ ],
+ "page_updated": "2026-12-20",
+ "installation": {
+  "type": "installer",
+  "host": "bản recomp PC uo-pc-recomp (dump ASIA 1.05)",
+  "ownership": "Bạn cần bản dump Unicorn Overlord hợp pháp của riêng mình. Gói chứa installer và overlay RomFS dựng từ gói Việt hóa cộng đồng cũ; không kèm hướng dẫn tải game.",
+  "download_intro": "Gói gồm installer Python, README tiếng Việt và thư mục overlay RomFS (<code>UnicornPatch.CPK</code>, <code>Unicorn_US.CPK</code>, <code>manifest.tsv</code>).",
+  "install_intro": "Installer kiểm tra đúng hash <code>uo.exe</code> ASIA 1.05, sao lưu bản gốc, vá 1 byte ngôn ngữ, chép overlay và cấu hình <code>uo.ini</code>.",
+  "update_warning": "Nếu bản recomp được Setup/Update build lại <code>uo.exe</code>, byte vá ngôn ngữ mất — chạy lại installer (hoặc <code>--overlay-only</code> nếu exe khác bản gốc)."
+ }
+}
