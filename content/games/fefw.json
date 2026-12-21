@@ -5,10 +5,10 @@
  "cover": "static/fefw/cover.jpg",
  "blurb": "Fire Emblem: Fortune's Weave — Việt hóa cho bản recomp trên PC và Steam Deck/handheld.",
  "status": "Hoàn thành",
- "version": "v1.0.1",
- "updated": "2026-12-18",
+ "version": "v1.0.2",
+ "updated": "2026-12-21",
  "game_build": "131072",
- "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.1",
+ "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.2",
  "wiki_url": "https://fe.haiho.net/",
  "summary": "Bản Việt hóa cho Fire Emblem: Fortune's Weave chạy bằng bản recomp (fefw-recomp) trên PC và Steam Deck. Toàn bộ hội thoại, nhiệm vụ, mô tả kỹ năng/vật phẩm, menu đã được soát lại; tên nhân vật, địa danh, tên lớp, tên vật phẩm và kỹ năng giữ nguyên tiếng Anh.",
  "intro": [
@@ -16,7 +16,8 @@
   "Toàn bộ 71.227 dòng có chữ đã được rà lại — sửa lỗi nghĩa, thống nhất cách xưng hô theo quan hệ nhân vật, và trả mọi tên riêng về đúng tiếng Anh."
  ],
  "highlights": [
-  "Bản v1.0.1 rà lại toàn bộ cách xưng hô (4 tuyến, camp, support, battle): 1.107 dòng / 110 tệp được thống nhất",
+  "Bản v1.0.2 rà soát xưng hô lần hai theo vai người nói: 52.011 dòng hội thoại được hai model chấm độc lập, 85 dòng / 33 tệp được sửa",
+  "Thống nhất xưng hô toàn game sau hai lượt rà (1.259 dòng / 128 tệp): Cai–Castor–Aurora, Theodora/Leda, Bertrand, Ultand, Centurio, Peter, Tialla, Ism và các nhân vật đồng hành",
   "71.227 dòng đã soát, 523 tệp ngôn ngữ; 99,95% dòng qua kiểm tra cấu trúc (tag, placeholder, xuống dòng)",
   "Mọi tên riêng, địa danh, tên lớp, tên vật phẩm/kỹ năng và chỉ số (Atk/Def/Avo…) giữ nguyên tiếng Anh",
   "557 tên riêng từng bị phiên âm sai đã được trả lại (Cai, Theodora, Talimun, Saramis, …); tên vật phẩm kiểu “Teff” được sửa về “cà phê”",
@@ -39,24 +40,24 @@
  "assets": [
   {
    "os": "windows",
-   "file": "FEFW.Viet.Hoa.v1.0.1.zip",
+   "file": "FEFW.Viet.Hoa.v1.0.2.zip",
    "hint": "chép thư mục viet-hoa vào mods/"
   },
   {
    "os": "deck",
-   "file": "FEFW.Viet.Hoa.v1.0.1.zip",
+   "file": "FEFW.Viet.Hoa.v1.0.2.zip",
    "hint": "chép viet-hoa vào mods/ của bản cài fefw-recomp"
   }
  ],
  "install": {
   "windows": [
-   "Tải <code>FEFW.Viet.Hoa.v1.0.1.zip</code> (dung lượng và SHA-256 ở thẻ tải phía trên) và giải nén.",
+   "Tải <code>FEFW.Viet.Hoa.v1.0.2.zip</code> (dung lượng và SHA-256 ở thẻ tải phía trên) và giải nén.",
    "Mở thư mục cài game (nơi có <code>fefw.exe</code>), vào tiếp thư mục <code>mods</code>.",
    "Chép nguyên thư mục <code>viet-hoa</code> vào <code>mods\\</code>.",
    "Chạy game. Trong <code>fefw.log</code> sẽ có dòng <code>mods: viet-hoa: RomFS from …</code> và <code>1 RomFS mod(s), 533 files</code> — đó là dấu hiệu mod đã nạp."
   ],
   "deck": [
-   "Tải <code>FEFW.Viet.Hoa.v1.0.1.zip</code> rồi giải nén.",
+   "Tải <code>FEFW.Viet.Hoa.v1.0.2.zip</code> rồi giải nén.",
    "Chuyển thư mục <code>viet-hoa</code> vào thư mục <code>mods/</code> của bản cài <code>fefw-recomp</code> (ví dụ <code>~/Games/Recomp Library/fefw-recomp/mods/</code> hoặc <code>~/Games/fefw-recomp/mods/</code>).",
    "Mở game; <code>fefw.log</code> phải ghi <code>1 RomFS mod(s), 533 files from mods</code>.",
    "Tuyệt đối không để một thư mục mod khác cạnh nó — mod nạp theo thứ tự tên và cái sau sẽ đè cái trước."
@@ -86,6 +87,16 @@
  ],
  "changelog": [
   {
+   "version": "v1.0.2",
+   "date": "2026-12-21",
+   "items": [
+    "Rà soát xưng hô lần hai theo chỉ số người nói (ATR1) và bản gốc tiếng Nhật: 52.011 dòng hội thoại / 468 gói được hai model AI độc lập chấm; 449 điểm nghi vấn → kiểm chứng → 85 dòng sửa / 33 tệp (Cai↔Aurora mẹ/con, Peter xưng thần/thiếu gia với Cai, Ultand em→chị, Centurio lão/ta→thần/Người, Theodora/Leda gọi Cai là em, Tialla/Peter tớ/cậu, …)",
+    "Lượt rà 19/12: bỏ các danh xưng không dùng (Công tử, Nương nương, Thiếu chủ) → thiếu gia / Người / Bệ hạ; Centurio↔Cai thần/thiếu gia – cháu/ngài; Ultand→Cai chị/em",
+    "Lớp sửa xưng hô hiện là 1.259 dòng / 128 tệp (v1.0.1: 1.107 dòng / 110 tệp)",
+    "Chữ ký màn hình tiêu đề và README cập nhật lên v1.0.2"
+   ]
+  },
+  {
    "version": "v1.0.1",
    "date": "2026-12-18",
    "items": [
@@ -106,7 +117,7 @@
    ]
   }
  ],
- "page_updated": "2026-12-18",
+ "page_updated": "2026-12-21",
  "installation": {
   "type": "mod",
   "host": "bản recomp PC (Windows và Steam Deck)",

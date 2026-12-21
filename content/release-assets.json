@@ -9,11 +9,11 @@
    "releaseTag": "faetactics-v1.0.0",
    "checkedFrom": "github release asset digest"
   },
-  "fefw/FEFW.Viet.Hoa.v1.0.1.zip": {
-   "size": 7644522,
-   "sha256": "fd871e8798e31c93a0e36f86a7215a37e3365145cffd8f11839f086d7fc7e046",
-   "url": "https://github.com/hhhai0304/viethoa/releases/download/fefw-v1.0.1/FEFW.Viet.Hoa.v1.0.1.zip",
-   "releaseTag": "fefw-v1.0.1",
+  "fefw/FEFW.Viet.Hoa.v1.0.2.zip": {
+   "size": 7644555,
+   "sha256": "081e530a54c9f764af9c638fedec7e76bc408bf43c43c1e0173db70615d3a5e4",
+   "url": "https://github.com/hhhai0304/viethoa/releases/download/fefw-v1.0.2/FEFW.Viet.Hoa.v1.0.2.zip",
+   "releaseTag": "fefw-v1.0.2",
    "checkedFrom": "github release asset digest"
   },
   "neo-twewy/NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.1.zip": {
