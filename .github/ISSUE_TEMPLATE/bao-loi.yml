@@ -18,9 +18,11 @@ body:
       label: Game
       options:
         - Temtem
-        - NEO: The World Ends with You
+        - "NEO: The World Ends with You"
         - Fae Tactics
-        - Fire Emblem: Fortune's Weave
+        - "Fire Emblem: Fortune's Weave"
+        - Unicorn Overlord
+        - "TROUBLESHOOTER: Abandoned Children"
         - Khác / không có trong danh sách
     validations:
       required: true
