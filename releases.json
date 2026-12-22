@@ -6,7 +6,7 @@
   "repo": "https://github.com/hhhai0304/viethoa"
  },
  "generatedFrom": {
-  "latestPageUpdate": "2026-12-21"
+  "latestPageUpdate": "2026-12-22"
  },
  "games": [
   {
@@ -69,22 +69,22 @@
    "name": "NEO: The World Ends with You",
    "platform": "PC",
    "installationType": "file_replacement",
-   "releaseVersion": "v1.0.1",
+   "releaseVersion": "v1.0.2",
    "compatibleGameBuilds": [
     "20270456"
    ],
-   "publishedAt": "2026-12-03",
+   "publishedAt": "2026-12-22",
    "status": "stable",
    "pageUrl": "https://hhhai0304.github.io/viethoa/neo-twewy/",
    "wikiUrl": null,
-   "releaseUrl": "https://github.com/hhhai0304/viethoa/releases/tag/neo-v1.0.1",
+   "releaseUrl": "https://github.com/hhhai0304/viethoa/releases/tag/neo-v1.0.2",
    "artifacts": [
     {
      "os": "windows",
-     "file": "NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.1.zip",
-     "url": "https://github.com/hhhai0304/viethoa/releases/download/neo-v1.0.1/NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.1.zip",
-     "size": 64150691,
-     "sha256": "1cc05a257ecd42568a21560fc8d0e9dc1b2063f2967fb46d6f65f76a740e5003"
+     "file": "NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.2.zip",
+     "url": "https://github.com/hhhai0304/viethoa/releases/download/neo-v1.0.2/NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.2.zip",
+     "size": 64277728,
+     "sha256": "18c9f03fee2978a60aee5b4f404425f4078bd62f2f2e94ae4686d9e664a66986"
     }
    ]
   },

@@ -16,11 +16,11 @@
    "releaseTag": "fefw-v1.0.2",
    "checkedFrom": "github release asset digest"
   },
-  "neo-twewy/NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.1.zip": {
-   "size": 64150691,
-   "sha256": "1cc05a257ecd42568a21560fc8d0e9dc1b2063f2967fb46d6f65f76a740e5003",
-   "url": "https://github.com/hhhai0304/viethoa/releases/download/neo-v1.0.1/NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.1.zip",
-   "releaseTag": "neo-v1.0.1",
+  "neo-twewy/NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.2.zip": {
+   "size": 64277728,
+   "sha256": "18c9f03fee2978a60aee5b4f404425f4078bd62f2f2e94ae4686d9e664a66986",
+   "url": "https://github.com/hhhai0304/viethoa/releases/download/neo-v1.0.2/NEO.The.World.Ends.with.You.Viet.Hoa.v1.0.2.zip",
+   "releaseTag": "neo-v1.0.2",
    "checkedFrom": "github release asset digest"
   },
   "temtem/Temtem_Linux.tar.gz": {
