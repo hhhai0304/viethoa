@@ -26,19 +26,19 @@
  "naming_policy": "Tên nhân vật, địa danh, tên phép và chỉ số giữ nguyên tiếng Anh — để bạn tra wiki, đọc hướng dẫn build hay nói chuyện với cộng đồng quốc tế mà không lệch thuật ngữ.",
  "screens": [
   {
+   "src": "../static/faetactics/title.jpg",
+   "alt": "Màn hình chính Fae Tactics với menu Chơi mới / Tải bản lưu bằng tiếng Việt",
+   "caption": "Màn hình chính"
+  },
+  {
    "src": "../static/faetactics/menu.jpg",
-   "alt": "Menu chính Fae Tactics tiếng Việt với hai lựa chọn Chơi mới và Tải bản lưu",
-   "caption": "Menu chính"
+   "alt": "Cận cảnh menu chính Fae Tactics: Chơi mới và Tải bản lưu",
+   "caption": "Menu chính — Chơi mới / Tải bản lưu"
   },
   {
    "src": "../static/faetactics/font.jpg",
-   "alt": "Kiểm tra font tiếng Việt trong game với đầy đủ thanh điệu",
-   "caption": "Kiểm tra dấu tiếng Việt"
-  },
-  {
-   "src": "../static/faetactics/title.jpg",
-   "alt": "Màn hình tiêu đề Fae Tactics",
-   "caption": "Màn hình tiêu đề"
+   "alt": "Menu tạm dừng Fae Tactics với đầy đủ dấu tiếng Việt: Hình ảnh, Âm thanh, Lời chơi, Ngôn ngữ, Thoát game, Quay lại",
+   "caption": "Menu tạm dừng — đủ dấu tiếng Việt"
   }
  ],
  "install": {
