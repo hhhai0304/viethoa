@@ -35,6 +35,26 @@
    "src": "../static/fefw/ingame.jpg",
    "alt": "Chú thích lớp nhân vật trong game bằng tiếng Việt, tên lớp giữ tiếng Anh",
    "caption": "Chú thích lớp nhân vật — tên lớp giữ tiếng Anh"
+  },
+  {
+   "src": "../static/fefw/battle-map.jpg",
+   "alt": "Bản đồ chiến đấu — lưới di chuyển và tầm tấn công",
+   "caption": "Bản đồ chiến đấu — lưới di chuyển và tầm tấn công"
+  },
+  {
+   "src": "../static/fefw/battle-prep.jpg",
+   "alt": "Chuẩn bị chiến đấu — thông tin trận, điều kiện thắng/thua",
+   "caption": "Chuẩn bị chiến đấu — thông tin trận, điều kiện thắng/thua"
+  },
+  {
+   "src": "../static/fefw/battle-dialogue.jpg",
+   "alt": "Hội thoại trong trận bằng tiếng Việt, tên riêng giữ tiếng Anh",
+   "caption": "Hội thoại trong trận"
+  },
+  {
+   "src": "../static/fefw/unit-info.jpg",
+   "alt": "Bảng thông tin đơn vị — chỉ số, kỹ năng",
+   "caption": "Bảng thông tin đơn vị — chỉ số, kỹ năng"
   }
  ],
  "assets": [
