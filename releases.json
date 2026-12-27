@@ -6,7 +6,7 @@
   "repo": "https://github.com/hhhai0304/viethoa"
  },
  "generatedFrom": {
-  "latestPageUpdate": "2026-12-26"
+  "latestPageUpdate": "2026-12-27"
  },
  "games": [
   {
@@ -38,29 +38,29 @@
    "name": "Fire Emblem: Fortune's Weave",
    "platform": "Switch 2",
    "installationType": "mod",
-   "releaseVersion": "v1.0.3",
+   "releaseVersion": "v1.0.4",
    "compatibleGameBuilds": [
     "131072"
    ],
-   "publishedAt": "2026-12-26",
+   "publishedAt": "2026-12-27",
    "status": "stable",
    "pageUrl": "https://hhhai0304.github.io/viethoa/fefw/",
    "wikiUrl": "https://fe.haiho.net/",
-   "releaseUrl": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.3",
+   "releaseUrl": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.4",
    "artifacts": [
     {
      "os": "windows",
-     "file": "FEFW.Viet.Hoa.v1.0.3.zip",
-     "url": "https://github.com/hhhai0304/viethoa/releases/download/fefw-v1.0.3/FEFW.Viet.Hoa.v1.0.3.zip",
-     "size": 15405375,
-     "sha256": "89c47ea7d409afa87af8264f8014968813cb97a0ec264a6c0d59c6151201a58c"
+     "file": "FEFW.Viet.Hoa.v1.0.4.zip",
+     "url": "https://github.com/hhhai0304/viethoa/releases/download/fefw-v1.0.4/FEFW.Viet.Hoa.v1.0.4.zip",
+     "size": 16252790,
+     "sha256": "5e2085b5115d0095af3049b7d28dce9a63953e02acf4696d2901585a1c7f7afd"
     },
     {
      "os": "deck",
-     "file": "FEFW.Viet.Hoa.v1.0.3.zip",
-     "url": "https://github.com/hhhai0304/viethoa/releases/download/fefw-v1.0.3/FEFW.Viet.Hoa.v1.0.3.zip",
-     "size": 15405375,
-     "sha256": "89c47ea7d409afa87af8264f8014968813cb97a0ec264a6c0d59c6151201a58c"
+     "file": "FEFW.Viet.Hoa.v1.0.4.zip",
+     "url": "https://github.com/hhhai0304/viethoa/releases/download/fefw-v1.0.4/FEFW.Viet.Hoa.v1.0.4.zip",
+     "size": 16252790,
+     "sha256": "5e2085b5115d0095af3049b7d28dce9a63953e02acf4696d2901585a1c7f7afd"
     }
    ]
   },
