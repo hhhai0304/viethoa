@@ -1,5 +1,6 @@
 /* Screenshot lightbox: click any gallery image to see it large.
-   Close with the × button, Escape or a backdrop click.
+   Close with the × button, Escape or a backdrop click; browse with the on-screen
+   ‹/› buttons or the Left/Right arrow keys among the page's screenshots.
    Zoom with the mouse wheel, pinch on touch screens, double-click/tap to toggle,
    drag to pan while zoomed. No dependencies. */
 (function () {
@@ -17,14 +18,28 @@
       '<p class="lb-caption"></p>' +
       '<button type="button" class="lb-close" aria-label="Đóng ảnh">×</button>' +
     '</div>' +
+    '<button type="button" class="lb-nav lb-prev" aria-label="Ảnh trước">‹</button>' +
     '<figure class="lb-stage"><img alt=""></figure>' +
-    '<p class="lb-hint">Cuộn chuột, chụm hai ngón hoặc phím +/− để phóng to · kéo để di chuyển · Esc để đóng</p>';
+    '<button type="button" class="lb-nav lb-next" aria-label="Ảnh sau">›</button>' +
+    '<p class="lb-hint">← → chuyển ảnh · Esc hoặc × để đóng · cuộn/chụm để phóng to · kéo để di chuyển</p>';
   document.body.appendChild(dlg);
 
   var img = dlg.querySelector(".lb-stage img");
   var stage = dlg.querySelector(".lb-stage");
   var caption = dlg.querySelector(".lb-caption");
-  var scale = 1, tx = 0, ty = 0;
+  var prevBtn = dlg.querySelector(".lb-prev");
+  var nextBtn = dlg.querySelector(".lb-next");
+  var scale = 1, tx = 0, ty = 0, current = 0;
+
+  var items = shots.map(function (shot) {
+    var figure = shot.closest("figure");
+    var cap = figure ? (figure.querySelector("figcaption") || {}).textContent || "" : "";
+    return { src: shot.currentSrc || shot.src, alt: shot.alt || "", text: cap };
+  });
+  if (items.length < 2) {
+    prevBtn.hidden = true;
+    nextBtn.hidden = true;
+  }
 
   function apply() {
     img.style.transform = "translate(" + tx + "px," + ty + "px) scale(" + scale + ")";
@@ -61,11 +76,18 @@
     return [r.left + r.width / 2, r.top + r.height / 2];
   }
 
-  function open(source, alt, text) {
-    img.src = source;
-    img.alt = alt || "";
-    caption.textContent = text || "";
+  function show(i) {
+    if (!items.length) return;
+    current = (i % items.length + items.length) % items.length;
+    var it = items[current];
+    img.src = it.src;
+    img.alt = it.alt;
+    caption.textContent = it.text;
     reset();
+  }
+
+  function open(i) {
+    show(i);
     if (typeof dlg.showModal === "function") dlg.showModal();
     else dlg.setAttribute("open", "");
     dlg.querySelector(".lb-close").focus();
@@ -76,9 +98,7 @@
     shot.tabIndex = 0;
     shot.setAttribute("role", "button");
     shot.setAttribute("aria-label", "Xem ảnh lớn: " + (shot.alt || ("ảnh " + (index + 1))));
-    var figure = shot.closest("figure");
-    var text = figure ? (figure.querySelector("figcaption") || {}).textContent || "" : "";
-    function go() { open(shot.currentSrc || shot.src, shot.alt, text); }
+    function go() { open(index); }
     shot.addEventListener("click", go);
     shot.addEventListener("keydown", function (e) {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); }
@@ -92,10 +112,16 @@
     if ((e.target === dlg || e.target === stage) && !dragged) dlg.close();
   });
   dlg.querySelector(".lb-close").addEventListener("click", function () { dlg.close(); });
+  prevBtn.addEventListener("click", function (e) { e.stopPropagation(); show(current - 1); });
+  nextBtn.addEventListener("click", function (e) { e.stopPropagation(); show(current + 1); });
+  dlg.addEventListener("cancel", function (e) { e.preventDefault(); dlg.close(); });
   // No zoom buttons: wheel, pinch, double-click and +/-/0 keep it keyboard usable.
   dlg.addEventListener("keydown", function (e) {
     var c = center();
-    if (e.key === "+" || e.key === "=") { e.preventDefault(); zoomAt(scale * 1.4, c[0], c[1]); }
+    if (e.key === "Escape") { e.preventDefault(); dlg.close(); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); show(current - 1); }
+    else if (e.key === "ArrowRight") { e.preventDefault(); show(current + 1); }
+    else if (e.key === "+" || e.key === "=") { e.preventDefault(); zoomAt(scale * 1.4, c[0], c[1]); }
     else if (e.key === "-" || e.key === "_") { e.preventDefault(); zoomAt(scale / 1.4, c[0], c[1]); }
     else if (e.key === "0") { e.preventDefault(); reset(); }
   });

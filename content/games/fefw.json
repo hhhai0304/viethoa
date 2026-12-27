@@ -55,6 +55,26 @@
    "src": "../static/fefw/unit-info.jpg",
    "alt": "Bảng thông tin đơn vị — chỉ số, kỹ năng",
    "caption": "Bảng thông tin đơn vị — chỉ số, kỹ năng"
+  },
+  {
+   "src": "../static/fefw/battle-action.jpg",
+   "alt": "Chọn hành động trong trận — menu lệnh đã Việt hoá",
+   "caption": "Chọn hành động trong trận"
+  },
+  {
+   "src": "../static/fefw/battle-clash.jpg",
+   "alt": "Giao chiến giữa Dietrich và Borgen — bảng dự báo trận đấu",
+   "caption": "Giao chiến — bảng dự báo trận đấu"
+  },
+  {
+   "src": "../static/fefw/quest-detail.jpg",
+   "alt": "Chi tiết thỉnh cầu Dead Warrior: Borgen — mục tiêu và phần thưởng",
+   "caption": "Chi tiết thỉnh cầu — mục tiêu và phần thưởng"
+  },
+  {
+   "src": "../static/fefw/town-hub.jpg",
+   "alt": "Khu trung tâm Dagsion — bản đồ và mục tiêu hiện tại",
+   "caption": "Khu trung tâm Dagsion"
   }
  ],
  "assets": [

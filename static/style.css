@@ -134,6 +134,12 @@ dialog.lb .lb-caption { margin: 0; font-size: .9rem; color: #cfe0d8; }
 dialog.lb .lb-close { flex: none; width: 44px; height: 44px; padding: 0; border: 1px solid #ffffff33; border-radius: 10px; background: #ffffff12; color: inherit; font-size: 1.5rem; line-height: 1; }
 dialog.lb .lb-close:hover { background: #ffffff24; border-color: #ffffff66; }
 dialog.lb .lb-close:focus-visible { outline: 3px solid #84e3c7; outline-offset: 2px; }
+dialog.lb .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 46px; height: 58px; padding: 0; border: 1px solid #ffffff33; border-radius: 10px; background: #ffffff12; color: inherit; font-size: 2rem; line-height: 1; cursor: pointer; }
+dialog.lb .lb-nav[hidden] { display: none; }
+dialog.lb .lb-nav:hover { background: #ffffff24; border-color: #ffffff66; }
+dialog.lb .lb-nav:focus-visible { outline: 3px solid #84e3c7; outline-offset: 2px; }
+dialog.lb .lb-prev { left: calc(10px + env(safe-area-inset-left)); }
+dialog.lb .lb-next { right: calc(10px + env(safe-area-inset-right)); }
 dialog.lb .lb-stage { margin: 0; display: grid; place-items: center; overflow: hidden; touch-action: none; overscroll-behavior: contain; }
 dialog.lb .lb-stage img { max-width: 100%; max-height: 100%; transform-origin: center center; will-change: transform; user-select: none; -webkit-user-drag: none; }
 dialog.lb .lb-stage.dragging img { cursor: grabbing !important; }
