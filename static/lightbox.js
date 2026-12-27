@@ -118,12 +118,15 @@
   // No zoom buttons: wheel, pinch, double-click and +/-/0 keep it keyboard usable.
   dlg.addEventListener("keydown", function (e) {
     var c = center();
+    if (e.key === "+" || e.key === "=") { e.preventDefault(); zoomAt(scale * 1.4, c[0], c[1]); }
+    else if (e.key === "-" || e.key === "_") { e.preventDefault(); zoomAt(scale / 1.4, c[0], c[1]); }
+    else if (e.key === "0") { e.preventDefault(); reset(); }
+  });
+  document.addEventListener("keydown", function (e) {
+    if (!dlg.hasAttribute("open")) return;
     if (e.key === "Escape") { e.preventDefault(); dlg.close(); }
     else if (e.key === "ArrowLeft") { e.preventDefault(); show(current - 1); }
     else if (e.key === "ArrowRight") { e.preventDefault(); show(current + 1); }
-    else if (e.key === "+" || e.key === "=") { e.preventDefault(); zoomAt(scale * 1.4, c[0], c[1]); }
-    else if (e.key === "-" || e.key === "_") { e.preventDefault(); zoomAt(scale / 1.4, c[0], c[1]); }
-    else if (e.key === "0") { e.preventDefault(); reset(); }
   });
 
   dlg.addEventListener("wheel", function (e) {
