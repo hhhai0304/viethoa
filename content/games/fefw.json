@@ -5,10 +5,10 @@
  "cover": "static/fefw/cover.jpg",
  "blurb": "Fire Emblem: Fortune's Weave — Việt hóa cho bản recomp trên PC và Steam Deck/handheld.",
  "status": "Hoàn thành",
- "version": "v1.0.5",
- "updated": "2026-12-27",
+ "version": "v1.0.6",
+ "updated": "2026-12-28",
  "game_build": "131072",
- "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.5",
+ "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.6",
  "wiki_url": "https://fe.haiho.net/",
  "summary": "Bản Việt hóa cho Fire Emblem: Fortune's Weave chạy bằng bản recomp (fefw-recomp) trên PC và Steam Deck. Toàn bộ hội thoại, nhiệm vụ, mô tả kỹ năng/vật phẩm, menu đã được soát lại; tên nhân vật, địa danh, tên lớp, tên vật phẩm và kỹ năng giữ nguyên tiếng Anh.",
  "intro": [
@@ -16,6 +16,7 @@
   "Toàn bộ 71.227 dòng có chữ đã được rà lại — sửa lỗi nghĩa, thống nhất cách xưng hô theo quan hệ nhân vật, và trả mọi tên riêng về đúng tiếng Anh."
  ],
  "highlights": [
+  "Bản v1.0.6: sửa tận gốc lỗi tràn khung — ngắt dòng lại theo đúng khung từng loại ô cho 5.534 dòng, viết gọn 1.368 dòng quá dài (tên riêng/thuật ngữ/tag giữ nguyên), font tinh chỉnh 92%; toàn bộ 71.149 dòng không còn vượt khung",
   "Bản v1.0.5: quét toàn bộ mô tả địa điểm bản đồ (thêm 131 mô tả còn bị cắt dòng 3, viết gọn còn 2 dòng), gộp dòng thừa ở BattleTitle/Chapter/Person; kế thừa các sửa lỗi v1.0.4",
   "Ngắt dòng có nhận biết control token cho 340 dòng hội thoại/Guide (giữ nguyên tag); mục tiêu HUD “Tham gia trận đấu đầu tiên…” nay là “Đấu trận vòng loại đầu tiên” gọn một dòng",
   "Font __System_Small dựng lại lớn hơn ~18% cho vùng điều kiện trận đấu; 79/523 tệp văn bản + 1 font thay đổi so với v1.0.3",
@@ -80,12 +81,12 @@
  "assets": [
   {
    "os": "windows",
-   "file": "FEFW.Viet.Hoa.v1.0.5.zip",
+   "file": "FEFW.Viet.Hoa.v1.0.6.zip",
    "hint": "chép thư mục viet-hoa vào mods/"
   },
   {
    "os": "deck",
-   "file": "FEFW.Viet.Hoa.v1.0.5.zip",
+   "file": "FEFW.Viet.Hoa.v1.0.6.zip",
    "hint": "chép viet-hoa vào mods/ của bản cài fefw-recomp"
   }
  ],
@@ -126,6 +127,17 @@
   }
  ],
  "changelog": [
+  {
+   "version": "v1.0.6",
+   "date": "2026-12-28",
+   "items": [
+    "Sửa lỗi tràn khung hội thoại: bề rộng khung tính đúng theo từng loại ô thay vì p99 cả tệp (SubQuest/Quest/Item/Skill/Tutorial/Roster…), ngắt dòng lại 5.534 dòng",
+    "Font dựng lại ở 92% cỡ hiện tại (vẫn lớn hơn ~11% so với bản vá gốc) và viết gọn 1.368 dòng quá dài, kiểm tra giữ nguyên tên riêng/thuật ngữ/số liệu/tag/placeholder",
+    "Xử lý 26 dòng đặc biệt: đoạn văn Ending/Obelisk/Theater và mô tả kỹ năng có placeholder",
+    "Kiểm tra toàn bộ 71.149 dòng: 0 dòng vượt khung hoặc quá số dòng; cấu trúc không lỗi mới; 6.923 dòng thay đổi trên 523 tệp + 7 font",
+    "Chữ ký/README/TECHNICAL lên v1.0.6"
+   ]
+  },
   {
    "version": "v1.0.5",
    "date": "2026-12-27",
@@ -188,7 +200,7 @@
    ]
   }
  ],
- "page_updated": "2026-12-27",
+ "page_updated": "2026-12-28",
  "installation": {
   "type": "mod",
   "host": "bản recomp PC (Windows và Steam Deck)",
