@@ -5,10 +5,10 @@
  "cover": "static/fefw/cover.jpg",
  "blurb": "Fire Emblem: Fortune's Weave — Việt hóa cho bản recomp trên PC và Steam Deck/handheld.",
  "status": "Hoàn thành",
- "version": "v1.0.6",
+ "version": "v1.0.7",
  "updated": "2026-12-28",
  "game_build": "131072",
- "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.6",
+ "release_url": "https://github.com/hhhai0304/viethoa/releases/tag/fefw-v1.0.7",
  "wiki_url": "https://fe.haiho.net/",
  "summary": "Bản Việt hóa cho Fire Emblem: Fortune's Weave chạy bằng bản recomp (fefw-recomp) trên PC và Steam Deck. Toàn bộ hội thoại, nhiệm vụ, mô tả kỹ năng/vật phẩm, menu đã được soát lại; tên nhân vật, địa danh, tên lớp, tên vật phẩm và kỹ năng giữ nguyên tiếng Anh.",
  "intro": [
@@ -16,14 +16,14 @@
   "Toàn bộ 71.227 dòng có chữ đã được rà lại — sửa lỗi nghĩa, thống nhất cách xưng hô theo quan hệ nhân vật, và trả mọi tên riêng về đúng tiếng Anh."
  ],
  "highlights": [
+  "Bản v1.0.7: trả lại cỡ chữ và độ giãn chữ như v1.0.5 (font dựng lại từ v1.0.5 theo tỉ lệ đồng nhất 97%, lớn hơn v1.0.6 ~5% và thoáng hơn ~9%); vẫn ngắt dòng đúng khung từng loại ô cho 5.590 dòng + viết gọn 2.523 dòng, 0 dòng tràn khung",
   "Bản v1.0.6: sửa tận gốc lỗi tràn khung — ngắt dòng lại theo đúng khung từng loại ô cho 5.534 dòng, viết gọn 1.368 dòng quá dài (tên riêng/thuật ngữ/tag giữ nguyên), font tinh chỉnh 92%; toàn bộ 71.149 dòng không còn vượt khung",
   "Bản v1.0.5: quét toàn bộ mô tả địa điểm bản đồ (thêm 131 mô tả còn bị cắt dòng 3, viết gọn còn 2 dòng), gộp dòng thừa ở BattleTitle/Chapter/Person; kế thừa các sửa lỗi v1.0.4",
   "Ngắt dòng có nhận biết control token cho 340 dòng hội thoại/Guide (giữ nguyên tag); mục tiêu HUD “Tham gia trận đấu đầu tiên…” nay là “Đấu trận vòng loại đầu tiên” gọn một dòng",
   "Font __System_Small dựng lại lớn hơn ~18% cho vùng điều kiện trận đấu; 79/523 tệp văn bản + 1 font thay đổi so với v1.0.3",
   "71.227 dòng đã soát, 523 tệp ngôn ngữ; 99,95% dòng qua kiểm tra cấu trúc (tag, placeholder, xuống dòng)",
   "Mọi tên riêng, địa danh, tên lớp, tên vật phẩm/kỹ năng và chỉ số (Atk/Def/Avo…) giữ nguyên tiếng Anh",
-  "557 tên riêng từng bị phiên âm sai đã được trả lại (Cai, Theodora, Talimun, Saramis, …); tên vật phẩm kiểu “Teff” được sửa về “cà phê”",
-  "Chỉ là một thư mục trong mods/ — không sửa tệp nào của game, gỡ bằng cách đổi tên thư mục"
+  "557 tên riêng từng bị phiên âm sai đã được trả lại (Cai, Theodora, Talimun, Saramis, …); tên vật phẩm kiểu “Teff” được sửa về “cà phê”"
  ],
  "naming_policy": "Tên nhân vật, địa danh, tên lớp, tên vật phẩm/kỹ năng và chỉ số giữ nguyên tiếng Anh — để bạn tra wiki, xem hướng dẫn build hay nói chuyện với cộng đồng quốc tế mà không lệch thuật ngữ.",
  "screens": [
@@ -81,12 +81,12 @@
  "assets": [
   {
    "os": "windows",
-   "file": "FEFW.Viet.Hoa.v1.0.6.zip",
+   "file": "FEFW.Viet.Hoa.v1.0.7.zip",
    "hint": "chép thư mục viet-hoa vào mods/"
   },
   {
    "os": "deck",
-   "file": "FEFW.Viet.Hoa.v1.0.6.zip",
+   "file": "FEFW.Viet.Hoa.v1.0.7.zip",
    "hint": "chép viet-hoa vào mods/ của bản cài fefw-recomp"
   }
  ],
@@ -127,6 +127,17 @@
   }
  ],
  "changelog": [
+  {
+   "version": "v1.0.7",
+   "date": "2026-12-28",
+   "items": [
+    "Khôi phục độ dễ đọc như v1.0.5: font dựng lại từ font v1.0.5 theo tỉ lệ đồng nhất 97%, giữ nguyên hình dáng và độ giãn chữ (v1.0.6 bị nhỏ 8% và siết khoảng cách chữ tiếng Việt ~3%)",
+    "Chạy lại ngắt dòng theo đúng khung từng loại ô trên nền chữ v1.0.5: 5.590 dòng ngắt lại + 2.523 dòng viết gọn (giữ tên riêng/thuật ngữ/số liệu/tag/đại từ)",
+    "Xử lý 29 dòng nhiều đoạn/đặc biệt: 17 ngắt dòng theo đoạn + 12 viết gọn (giữ nguyên control token)",
+    "Kiểm tra toàn bộ 71.149 dòng: 0 dòng tràn khung hoặc quá số dòng; cấu trúc không lỗi mới; 7 font + 523 tệp văn bản cập nhật",
+    "Chữ ký/README/TECHNICAL lên v1.0.7"
+   ]
+  },
   {
    "version": "v1.0.6",
    "date": "2026-12-28",
